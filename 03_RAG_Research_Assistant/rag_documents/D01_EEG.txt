@@ -1,0 +1,45 @@
+﻿Document ID: D01
+
+Title: Electroencephalography (EEG)
+
+DEFINITION
+
+EEG stands for Electroencephalography.
+
+Electroencephalography is a non-invasive
+neurophysiological technique that records the
+electrical activity of the brain through electrodes
+placed on the scalp.
+
+EEG signals primarily reflect the synchronized
+electrical activity of cortical neuronal populations
+and are typically measured in microvolts.
+
+SCIENTIFIC IMPORTANCE
+
+EEG provides information about brain activity
+over time and allows researchers to investigate
+different physiological and cognitive states.
+
+APPLICATION IN NEUROAI
+
+NeuroAI uses EEG recordings to investigate
+electrophysiological differences between eyes-open
+and eyes-closed conditions through deep learning.
+
+EXPERIMENTAL DATASET
+
+Participants: 30
+EEG recordings: 60
+Spectrograms: 900
+EEG channels: 64
+Sampling frequency: 160 Hz
+
+SOURCES
+
+Dataset:
+https://physionet.org/content/eegmmidb/1.0.0/
+
+Experimental results:
+NeuroAI Final Capstone Report.
+
