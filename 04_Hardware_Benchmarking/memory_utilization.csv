@@ -1,0 +1,5 @@
+Model,Device,RAM Before (MiB),Maximum Sampled RAM (MiB),Incremental GPU Peak (MiB)
+Baseline,CPU,2065.5625,2107.875,
+Fine-Tuning,CPU,2107.875,2107.875,
+Baseline,CUDA,2107.875,2107.875,259.24609375
+Fine-Tuning,CUDA,2107.875,2107.875,259.24609375

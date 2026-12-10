@@ -1,0 +1,11 @@
+Component,Specification
+Operating System,Linux-6.6.159+-x86_64-with-glibc2.39
+CPU Architecture,x86_64
+Physical CPU Cores,1
+Logical CPU Cores,2
+PyTorch Threads,1
+RAM (GiB),12.67
+PyTorch Version,2.14.1+cu130
+CUDA Available,True
+GPU,Tesla T4
+GPU VRAM (GiB),14.56
