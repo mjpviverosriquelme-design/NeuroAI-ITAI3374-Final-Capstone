@@ -1,0 +1,11 @@
+{
+  "chunk": {
+    "chunk_id": "D01_C04",
+    "document_id": "D01",
+    "section": "EXPERIMENTAL DATASET",
+    "content": "Participants: 30\nEEG recordings: 60\nSpectrograms: 900\nEEG channels: 64\nSampling frequency: 160 Hz",
+    "source_file": "D01_EEG.txt"
+  },
+  "similarity": 0.5291708766334386,
+  "retrieval_ms": 6.195299909450114
+}

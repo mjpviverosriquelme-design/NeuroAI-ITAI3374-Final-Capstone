@@ -1,0 +1,20 @@
+[
+  {
+    "model": "Baseline",
+    "prediction": "Eyes Closed",
+    "recorded_prediction": "Eyes Closed",
+    "actual": "Eyes Open",
+    "softmax": 0.6874662637710571,
+    "warm_latency_ms": 85.9913999447599,
+    "matches_recorded": true
+  },
+  {
+    "model": "Fine-Tuning",
+    "prediction": "Eyes Closed",
+    "recorded_prediction": "Eyes Closed",
+    "actual": "Eyes Open",
+    "softmax": 0.9907834529876709,
+    "warm_latency_ms": 91.87430003657937,
+    "matches_recorded": true
+  }
+]

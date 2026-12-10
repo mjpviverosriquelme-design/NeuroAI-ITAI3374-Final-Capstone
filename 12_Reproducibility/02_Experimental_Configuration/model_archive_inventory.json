@@ -1,0 +1,9 @@
+[
+  {
+    "archive": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\ITAI3374_EEG_Final_Capstone.zip",
+    "weights": [
+      "02_Fine_Tuning/best_finetuned_resnet18.pth",
+      "01_Baseline/best_resnet18.pth"
+    ]
+  }
+]

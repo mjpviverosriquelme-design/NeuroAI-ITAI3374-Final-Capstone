@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5:0.5b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 64,
+    "num_gpu": 0
+  },
+  "hardware": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Module_08_Local_AI_Lab.py": "e89473360ff88100ddd9a384a7075ad3ea244668ad07515beec373c80233aad5",
+    "Module_08_Document_Test_Cases.csv": "98cc340d1bc146ccf0f349c9516b72b72e9116f46b4333526941d51058c60d32",
+    "Module_08_Fictional_Pump_Manual.txt": "efadcfe8507208c52ed63ecd6932318867e557383315643dccd9e6b7347dab13",
+    "Module_08_Fictional_Lab_Policy.txt": "4c8e2a582f0d213754194701edec87e2623e1f23ec8967c7174aee2f8a927028"
+  },
+  "started": "2026-12-07T07:59:11.303163",
+  "review": "Manual: check complete factual support, correct explicit citation for answerable cases, abstention for unknown cases, and no unsupported claims. Technical failures are FAIL. No fabricated scores."
+}

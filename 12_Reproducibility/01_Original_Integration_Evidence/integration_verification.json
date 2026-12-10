@@ -1,0 +1,92 @@
+[
+  {
+    "ID": "V01",
+    "Verification": "Baseline ResNet-18 weights",
+    "Status": "PENDING",
+    "Result": "Weights may be embedded in original ZIP"
+  },
+  {
+    "ID": "V02",
+    "Verification": "Fine-tuned ResNet-18 weights",
+    "Status": "PENDING",
+    "Result": "Weights may be embedded in original ZIP"
+  },
+  {
+    "ID": "V03",
+    "Verification": "Original Streamlit source",
+    "Status": "PASS",
+    "Result": "Python syntax verified"
+  },
+  {
+    "ID": "V04",
+    "Verification": "Hardware inventory",
+    "Status": "PASS",
+    "Result": "7.8108"
+  },
+  {
+    "ID": "V05",
+    "Verification": "RAG documentary index",
+    "Status": "PASS",
+    "Result": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_index\\chunks.json"
+  },
+  {
+    "ID": "V06",
+    "Verification": "TF-IDF retrieval",
+    "Status": "PASS",
+    "Result": "D01_C04; similarity=0.529171"
+  },
+  {
+    "ID": "V07",
+    "Verification": "Ollama model availability",
+    "Status": "PASS",
+    "Result": "qwen2.5:0.5b, qwen:latest, qwen3:0.6b"
+  },
+  {
+    "ID": "V08",
+    "Verification": "RAG inference execution",
+    "Status": "PASS",
+    "Result": "The question asks for the number of EEG channels used and the sampling frequency. The source identifier is D01_C04."
+  },
+  {
+    "ID": "V09",
+    "Verification": "RAG factual verification",
+    "Status": "FAIL",
+    "Result": "Expected facts: 64 channels; 160 Hz. Full grounding requires human review."
+  },
+  {
+    "ID": "V10",
+    "Verification": "Experimental metrics inventory",
+    "Status": "REVIEW",
+    "Result": "2 of 3 expected tables found"
+  },
+  {
+    "ID": "V11",
+    "Verification": "Integrated application source",
+    "Status": "PASS",
+    "Result": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\neuroai_integrated_app.py"
+  },
+  {
+    "ID": "V12",
+    "Verification": "Streamlit service health",
+    "Status": "PASS",
+    "Result": "HTTP health check"
+  },
+  {
+    "ID": "V13",
+    "Verification": "Baseline EEG live prediction",
+    "Status": "PENDING",
+    "Result": "Upload spectrogram in Streamlit"
+  },
+  {
+    "ID": "V14",
+    "Verification": "Fine-tuned EEG live prediction",
+    "Status": "PENDING",
+    "Result": "Upload spectrogram in Streamlit"
+  },
+  {
+    "ID": "V15",
+    "Verification": "Integrated interface verification",
+    "Status": "PENDING",
+    "Result": "Verify all three pages in browser"
+  }
+]

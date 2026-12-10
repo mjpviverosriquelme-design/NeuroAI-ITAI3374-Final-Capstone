@@ -1,0 +1,16 @@
+ID,Verification,Status,Result
+V01,Baseline ResNet-18 weights,PENDING,Weights may be embedded in original ZIP
+V02,Fine-tuned ResNet-18 weights,PENDING,Weights may be embedded in original ZIP
+V03,Original Streamlit source,PASS,Python syntax verified
+V04,Hardware inventory,PASS,7.8108
+V05,RAG documentary index,PASS,C:\Users\REDACTED_USER\Downloads\NeuroAI_Demo\rag_index\chunks.json
+V06,TF-IDF retrieval,PASS,D01_C04; similarity=0.529171
+V07,Ollama model availability,PASS,"qwen2.5:0.5b, qwen:latest, qwen3:0.6b"
+V08,RAG inference execution,PASS,The question asks for the number of EEG channels used and the sampling frequency. The source identifier is D01_C04.
+V09,RAG factual verification,FAIL,Expected facts: 64 channels; 160 Hz. Full grounding requires human review.
+V10,Experimental metrics inventory,REVIEW,2 of 3 expected tables found
+V11,Integrated application source,PASS,C:\Users\REDACTED_USER\Downloads\NeuroAI_Demo\neuroai_integrated_app.py
+V12,Streamlit service health,PASS,HTTP health check
+V13,Baseline EEG live prediction,PENDING,Upload spectrogram in Streamlit
+V14,Fine-tuned EEG live prediction,PENDING,Upload spectrogram in Streamlit
+V15,Integrated interface verification,PENDING,Verify all three pages in browser

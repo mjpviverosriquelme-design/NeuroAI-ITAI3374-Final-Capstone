@@ -1,0 +1,8 @@
+{
+  "question": "How many EEG channels were used, and what was the sampling frequency?",
+  "response": "The question asks for the number of EEG channels used and the sampling frequency. The source identifier is D01_C04.",
+  "model_called": true,
+  "source": "D01_C04",
+  "similarity": 0.5291708766334386,
+  "elapsed_s": 7.622985899914056
+}

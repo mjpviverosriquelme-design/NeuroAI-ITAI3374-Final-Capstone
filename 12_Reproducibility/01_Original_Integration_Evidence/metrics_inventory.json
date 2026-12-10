@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Acceptance Criteria",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_evidence\\acceptance_criteria_20261207_082012\\acceptance_results.csv",
+    "sha256": "9badca930690ef5a72888f83bbfe5f4a4d56093ffbd67dcfad05404c321dcd37",
+    "rows": 9,
+    "columns": 9
+  },
+  {
+    "name": "Concurrency Summary",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_evidence\\concurrency_20261207_072318\\concurrency_summary.csv",
+    "sha256": "d8d490df0beefb29359ffbb93073bb3a94602ec9b3391ecb06733ecc85d44fb4",
+    "rows": 3,
+    "columns": 19
+  },
+  {
+    "name": "Request Measurements",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_evidence\\concurrency_20261207_072318\\request_measurements.csv",
+    "sha256": "8a1747e7779a7d58a0e3e30cbe7f4ca5dd909aa9e3414843a113d285b2ead084",
+    "rows": 60,
+    "columns": 19
+  },
+  {
+    "name": "Resource Monitoring",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_evidence\\concurrency_20261207_072318\\resource_samples.csv",
+    "sha256": "34162ea944790d1b05f01722b537aa95cd52b0dfdbe539e0849cb8b05ae24f25",
+    "rows": 559,
+    "columns": 5
+  },
+  {
+    "name": "RAG Failure Cases",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\rag_evidence\\failure_tests_20261207_065231\\rag_failure_results.csv",
+    "sha256": "068df70efab6353b095004af6e0a3f7efca8b0b1c724b1b170c30e4ced54653e",
+    "rows": 11,
+    "columns": 10
+  },
+  {
+    "name": "Addendum Worksheet",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\Module08_Evaluation\\evaluation_runs\\20261207_075911_138231\\Evaluation_Worksheet_15.csv",
+    "sha256": "f75a9c4821ac40d5edc8d08f8147e5ebc1f39f0253a89dd99d4140c69b25bf47",
+    "rows": 15,
+    "columns": 11
+  },
+  {
+    "name": "Expected Cases",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\Module08_Evaluation\\evaluation_runs\\20261207_075911_138231\\expected_cases.csv",
+    "sha256": "e978ca8d577709a6554833eb2cd4cba4b6274dea535ba6643b56cdcadf9495a3",
+    "rows": 15,
+    "columns": 4
+  },
+  {
+    "name": "Held-out Cases",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\Module08_Evaluation\\evaluation_runs\\20261207_075911_138231\\heldout_cases.csv",
+    "sha256": "9d30404d142a62b3168a0f1d91293c155d609adce8f03bb6233255eb894224a1",
+    "rows": 5,
+    "columns": 4
+  },
+  {
+    "name": "Addendum Raw Results",
+    "path": "C:\\Users\\REDACTED_USER\\Downloads\\NeuroAI_Demo\\Module08_Evaluation\\evaluation_runs\\20261207_075911_138231\\results.csv",
+    "sha256": "acbbf5002f0e456157b7dbc9bca4d6de2ea7aac82385c49b6771aca242cf3df4",
+    "rows": 15,
+    "columns": 15
+  }
+]

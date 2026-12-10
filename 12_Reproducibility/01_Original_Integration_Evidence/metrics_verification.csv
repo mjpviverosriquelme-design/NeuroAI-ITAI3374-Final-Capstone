@@ -1,0 +1,10 @@
+﻿Metric,File,Rows,Columns,Status,Error
+Acceptance Criteria,acceptance_results.csv,9,9,PASS,
+Concurrency Summary,concurrency_summary.csv,3,19,PASS,
+Request Measurements,request_measurements.csv,60,19,PASS,
+Resource Monitoring,resource_samples.csv,559,5,PASS,
+RAG Failure Cases,rag_failure_results.csv,11,10,PASS,
+Addendum Worksheet,Evaluation_Worksheet_15.csv,15,11,PASS,
+Expected Cases,expected_cases.csv,15,4,PASS,
+Held-out Cases,heldout_cases.csv,5,4,PASS,
+Addendum Raw Results,results.csv,15,15,PASS,

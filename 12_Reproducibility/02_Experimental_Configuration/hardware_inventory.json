@@ -1,0 +1,17 @@
+{
+  "operating_system": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "total_ram_gib": 7.8108,
+  "available_ram_gib": 1.1279,
+  "ram_percent": 85.6,
+  "software": {
+    "streamlit": "1.68.0",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2",
+    "psutil": "7.2.2"
+  }
+}

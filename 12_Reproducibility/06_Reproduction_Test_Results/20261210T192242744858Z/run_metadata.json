@@ -1,0 +1,25 @@
+{
+  "run_id": "20261210T192242744858Z",
+  "commit": "3ba4301e0759b693f1fec610391c815837f7f9d8",
+  "tracked_worktree_dirty": true,
+  "python": "3.14.7",
+  "os": "Windows",
+  "os_release": "11",
+  "architecture": "AMD64",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2",
+    "streamlit": "1.68.0",
+    "Pillow": "13.0.0",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "psutil": "7.2.2"
+  },
+  "archive": {
+    "name": "ITAI3374_EEG_Final_Capstone.zip",
+    "size_bytes": 156682413,
+    "sha256": "9ead0618012a10cd57ab0cb8996b52f1138d4312956c068177095223141f2d7b"
+  }
+}

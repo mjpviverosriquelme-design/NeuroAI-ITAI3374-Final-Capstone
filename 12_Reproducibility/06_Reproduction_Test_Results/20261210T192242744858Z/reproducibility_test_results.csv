@@ -1,0 +1,31 @@
+test,status,detail
+Import torch,PASS,2.15.0+cpu
+Import torchvision,PASS,0.29.2
+Import streamlit,PASS,1.68.0
+Import Pillow,PASS,13.0.0
+Import pandas,PASS,3.1.2
+Import scikit-learn,PASS,1.9.1
+Import numpy,PASS,2.5.4
+Import scipy,PASS,1.18.1
+Import psutil,PASS,7.2.2
+Dependency consistency,PASS,No broken requirements found.
+EEG archive CRC and required entries,PASS,CRC failure=None; missing=[]; entries=1054
+Checkpoint identity best_resnet18.pth,PASS,archive_sha256=e4088dfd76b94056dd2894c1d7992f3bec3e4b1348db990bffd9f2508ecfd1d4; repository_sha256=e4088dfd76b94056dd2894c1d7992f3bec3e4b1348db990bffd9f2508ecfd1d4
+Checkpoint identity best_finetuned_resnet18.pth,PASS,archive_sha256=86b61363b10c846af3be26fa6fde9ae09185f72feaa70c8e3eebb5ce3eff183d; repository_sha256=86b61363b10c846af3be26fa6fde9ae09185f72feaa70c8e3eebb5ce3eff183d
+Historical accuracy baseline_external_predictions.csv,PASS,"226/300; accuracy=75.3333%; recomputed from saved predictions, not new inference"
+Historical accuracy finetuning_external_predictions.csv,PASS,"259/300; accuracy=86.3333%; recomputed from saved predictions, not new inference"
+Metrics inventory,PASS,10 entries
+CSV Final EEG model comparison,PASS,4 rows; 4 columns
+CSV Baseline external metrics,PASS,5 rows; 5 columns
+CSV Fine-tuned external metrics,PASS,5 rows; 5 columns
+CSV Participant model comparison,PASS,10 rows; 5 columns
+CSV Inferential statistics,PASS,5 rows; 3 columns
+CSV Final inference benchmark,PASS,4 rows; 7 columns
+CSV Observed concurrency,PASS,3 rows; 6 columns
+CSV Security control status,PASS,9 rows; 2 columns
+CSV Three-year TCO,PASS,3 rows; 17 columns
+CSV TCO sensitivity,PASS,9 rows; 17 columns
+RAG retrieval,PASS,source=D01_C04; similarity=0.529170877; retrieval_ms=10.0004
+RAG live generation factual screening,FAIL,Expected numeric facts and source not all present
+Live EEG checkpoint inference,PASS,"One CPU holdout sample; compares predictions with historical labels, not clinical correctness or full holdout accuracy"
+Integrated browser interaction,NOT_RUN,Manual UI verification required; this script is not a browser test

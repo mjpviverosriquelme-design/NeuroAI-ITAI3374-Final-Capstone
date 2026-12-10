@@ -1,0 +1,65 @@
+[
+  {
+    "Metric": "Acceptance Criteria",
+    "File": "acceptance_results.csv",
+    "Rows": 9,
+    "Columns": 9,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Concurrency Summary",
+    "File": "concurrency_summary.csv",
+    "Rows": 3,
+    "Columns": 19,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Request Measurements",
+    "File": "request_measurements.csv",
+    "Rows": 60,
+    "Columns": 19,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Resource Monitoring",
+    "File": "resource_samples.csv",
+    "Rows": 559,
+    "Columns": 5,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "RAG Failure Cases",
+    "File": "rag_failure_results.csv",
+    "Rows": 11,
+    "Columns": 10,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Addendum Worksheet",
+    "File": "Evaluation_Worksheet_15.csv",
+    "Rows": 15,
+    "Columns": 11,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Expected Cases",
+    "File": "expected_cases.csv",
+    "Rows": 15,
+    "Columns": 4,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Held-out Cases",
+    "File": "heldout_cases.csv",
+    "Rows": 5,
+    "Columns": 4,
+    "Status": "PASS"
+  },
+  {
+    "Metric": "Addendum Raw Results",
+    "File": "results.csv",
+    "Rows": 15,
+    "Columns": 15,
+    "Status": "PASS"
+  }
+]

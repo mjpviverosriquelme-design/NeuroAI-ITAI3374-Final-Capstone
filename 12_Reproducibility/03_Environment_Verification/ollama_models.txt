@@ -1,0 +1,4 @@
+﻿NAME            ID              SIZE      MODIFIED    
+qwen2.5:0.5b    a8b0c5157701    397 MB    6 weeks ago    
+qwen:latest     d53d04290064    2.3 GB    6 weeks ago    
+qwen3:0.6b      7df6b6e09427    522 MB    6 weeks ago    
