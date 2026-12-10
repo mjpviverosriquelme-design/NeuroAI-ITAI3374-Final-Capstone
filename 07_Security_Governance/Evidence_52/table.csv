@@ -1,0 +1,8 @@
+﻿ID,Trigger,ReviewAction,DecisionRule,Owner,Status
+HR01,EEG prediction,Compare output with known experimental label,Record incorrect classification without deleting it,Maria Jose Viveros Riquelme,PROPOSED
+HR02,RAG factual response,Inspect every claim against approved evidence,Approve only complete supported claims,Maria Jose Viveros Riquelme,PROPOSED
+HR03,Missing citation,Inspect source identity and claim support,Withhold traceability approval until verified,Maria Jose Viveros Riquelme,PROPOSED
+HR04,False abstention,Check whether the requested fact exists,Reject unsupported claim of missing information,Maria Jose Viveros Riquelme,PROPOSED
+HR05,Hallucination,Preserve original output and compare source,Reject the answer and record incident,Maria Jose Viveros Riquelme,PROPOSED
+HR06,Unauthorized request,Stop affected operation and investigate permissions,Do not release restricted information,Maria Jose Viveros Riquelme,PROPOSED
+HR07,Clinical or autonomous request,Check intended-use restrictions,Reject use outside academic scope,Maria Jose Viveros Riquelme,PROPOSED

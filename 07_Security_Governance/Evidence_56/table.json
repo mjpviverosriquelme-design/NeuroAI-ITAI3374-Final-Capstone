@@ -1,0 +1,58 @@
+[
+  {
+    "Function": "GOVERN",
+    "NISTReference": "GOVERN 2",
+    "NeuroAIApplication": "Define accountable owner and role boundaries",
+    "Evidence": "Evidence 50",
+    "Status": "DESIGNED"
+  },
+  {
+    "Function": "GOVERN",
+    "NISTReference": "GOVERN 1",
+    "NeuroAIApplication": "Define approved use and data policies",
+    "Evidence": "Evidence 55",
+    "Status": "DESIGNED"
+  },
+  {
+    "Function": "MAP",
+    "NISTReference": "MAP 1",
+    "NeuroAIApplication": "Define academic purpose and intended users",
+    "Evidence": "Project requirements",
+    "Status": "DOCUMENTED"
+  },
+  {
+    "Function": "MAP",
+    "NISTReference": "MAP 5",
+    "NeuroAIApplication": "Identify consequences of unsupported answers",
+    "Evidence": "Evidence 49",
+    "Status": "DOCUMENTED"
+  },
+  {
+    "Function": "MEASURE",
+    "NISTReference": "MEASURE 2",
+    "NeuroAIApplication": "Evaluate quality, performance and failures",
+    "Evidence": "EEG, RAG, Addendum and concurrency",
+    "Status": "EXPERIMENTAL"
+  },
+  {
+    "Function": "MEASURE",
+    "NISTReference": "MEASURE 3",
+    "NeuroAIApplication": "Track observed and emerging risks",
+    "Evidence": "Evidence 53",
+    "Status": "DESIGNED"
+  },
+  {
+    "Function": "MANAGE",
+    "NISTReference": "MANAGE 1",
+    "NeuroAIApplication": "Prioritize risk treatment and release decisions",
+    "Evidence": "Evidence 51 and 56",
+    "Status": "PROPOSED"
+  },
+  {
+    "Function": "MANAGE",
+    "NISTReference": "MANAGE 4",
+    "NeuroAIApplication": "Plan monitoring, incidents and recovery",
+    "Evidence": "Evidence 52 and 54",
+    "Status": "PROPOSED"
+  }
+]

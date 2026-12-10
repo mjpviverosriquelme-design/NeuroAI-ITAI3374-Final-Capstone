@@ -1,0 +1,68 @@
+[
+  {
+    "PolicyArea": "Public research data",
+    "NeuroAIRequirement": "Use PhysioNet EEGMMIDB subject to dataset terms",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Approved corpus",
+    "NeuroAIRequirement": "Maintain an explicit list of permitted documents",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Synthetic classroom data",
+    "NeuroAIRequirement": "Keep instructor materials separate from EEG data",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Confidential information",
+    "NeuroAIRequirement": "Prohibit confidential and identifiable records",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Access control",
+    "NeuroAIRequirement": "Limit modification to the project owner",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Retention",
+    "NeuroAIRequirement": "Proposed 12 months after submission, subject to institutional requirements and dataset terms",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Deletion",
+    "NeuroAIRequirement": "Review and remove unnecessary copies after retention",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Versioning",
+    "NeuroAIRequirement": "Preserve model digest, source hash and code version",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Backup",
+    "NeuroAIRequirement": "Maintain local and approved secondary copies",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Recovery",
+    "NeuroAIRequirement": "Test file opening and compare restored hashes",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "PolicyArea": "Safe logging",
+    "NeuroAIRequirement": "Record technical identifiers without sensitive data",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  }
+]

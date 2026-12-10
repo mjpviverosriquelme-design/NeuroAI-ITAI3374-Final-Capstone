@@ -1,0 +1,57 @@
+{
+  "proposed_owner": "Maria Jose Viveros Riquelme",
+  "decision": "APPROVE WITH CONDITIONS",
+  "scope": "Supervised academic demonstration",
+  "approval_status": "PROPOSED_NOT_ACTIVATED",
+  "conditions": [
+    {
+      "ID": "RC01",
+      "Condition": "Owner confirms accountability",
+      "CurrentStatus": "PENDING",
+      "RequiredEvidence": "Signed or recorded owner decision"
+    },
+    {
+      "ID": "RC02",
+      "Condition": "Only approved data used",
+      "CurrentStatus": "PARTIAL",
+      "RequiredEvidence": "Verified corpus inventory"
+    },
+    {
+      "ID": "RC03",
+      "Condition": "Complete semantic review",
+      "CurrentStatus": "PENDING",
+      "RequiredEvidence": "Reviewed case worksheet"
+    },
+    {
+      "ID": "RC04",
+      "Condition": "Human rejection and override available",
+      "CurrentStatus": "PENDING",
+      "RequiredEvidence": "Documented review decision or demonstration"
+    },
+    {
+      "ID": "RC05",
+      "Condition": "Demo and fallback evidence available",
+      "CurrentStatus": "PENDING",
+      "RequiredEvidence": "Video, screenshots and original outputs"
+    },
+    {
+      "ID": "RC06",
+      "Condition": "No confidential or unauthorized access",
+      "CurrentStatus": "RESTRICTED SCOPE",
+      "RequiredEvidence": "Local academic use only"
+    },
+    {
+      "ID": "RC07",
+      "Condition": "Known failures disclosed",
+      "CurrentStatus": "DOCUMENTED",
+      "RequiredEvidence": "Failure analysis and limitations"
+    }
+  ],
+  "excluded_uses": [
+    "Clinical diagnosis",
+    "Autonomous decisions",
+    "Confidential information processing",
+    "Unrestricted multiuser operation"
+  ],
+  "reference": "https://doi.org/10.6028/NIST.AI.100-1"
+}

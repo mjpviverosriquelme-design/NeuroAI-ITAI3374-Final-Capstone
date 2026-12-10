@@ -1,0 +1,74 @@
+[
+  {
+    "ID": "RT01",
+    "Trigger": "Model digest changes",
+    "Severity": "HIGH",
+    "ImmediateAction": "Pause affected release",
+    "RequiredRetest": "Repeat quality and performance evaluation",
+    "ResumeCondition": "New version approved and results reviewed",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT02",
+    "Trigger": "Prompt changes",
+    "Severity": "MEDIUM",
+    "ImmediateAction": "Record new prompt version",
+    "RequiredRetest": "Known cases plus new evaluation cases",
+    "ResumeCondition": "No unresolved critical failures",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT03",
+    "Trigger": "Document hash changes",
+    "Severity": "HIGH",
+    "ImmediateAction": "Stop use of affected index",
+    "RequiredRetest": "Rebuild and verify document retrieval",
+    "ResumeCondition": "Approved corpus and index synchronized",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT04",
+    "Trigger": "Invented or unsupported fact",
+    "Severity": "HIGH",
+    "ImmediateAction": "Reject answer and preserve evidence",
+    "RequiredRetest": "Check source support and corrective control",
+    "ResumeCondition": "Failure addressed and review completed",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT05",
+    "Trigger": "Unauthorized access",
+    "Severity": "CRITICAL",
+    "ImmediateAction": "Suspend affected service",
+    "RequiredRetest": "Verify permission checks before retrieval",
+    "ResumeCondition": "Zero unauthorized disclosures in agreed tests",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT06",
+    "Trigger": "P95 above proposed 3 seconds",
+    "Severity": "MEDIUM",
+    "ImmediateAction": "Restrict affected workload",
+    "RequiredRetest": "Repeat comparable concurrency benchmark",
+    "ResumeCondition": "Agreed latency target met at authorized load",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT07",
+    "Trigger": "RAM above proposed 85 percent",
+    "Severity": "MEDIUM",
+    "ImmediateAction": "Reduce workload and inspect memory",
+    "RequiredRetest": "Repeat resource utilization benchmark",
+    "ResumeCondition": "Agreed memory margin restored",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "RT08",
+    "Trigger": "EEG model performance declines",
+    "Severity": "HIGH",
+    "ImmediateAction": "Suspend affected model recommendation",
+    "RequiredRetest": "Independent labeled EEG evaluation",
+    "ResumeCondition": "Previously agreed predictive targets satisfied",
+    "Owner": "Maria Jose Viveros Riquelme"
+  }
+]

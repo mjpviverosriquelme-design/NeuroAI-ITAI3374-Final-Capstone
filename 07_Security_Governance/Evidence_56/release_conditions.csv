@@ -1,0 +1,8 @@
+﻿ID,Condition,CurrentStatus,RequiredEvidence
+RC01,Owner confirms accountability,PENDING,Signed or recorded owner decision
+RC02,Only approved data used,PARTIAL,Verified corpus inventory
+RC03,Complete semantic review,PENDING,Reviewed case worksheet
+RC04,Human rejection and override available,PENDING,Documented review decision or demonstration
+RC05,Demo and fallback evidence available,PENDING,"Video, screenshots and original outputs"
+RC06,No confidential or unauthorized access,RESTRICTED SCOPE,Local academic use only
+RC07,Known failures disclosed,DOCUMENTED,Failure analysis and limitations

@@ -1,0 +1,7 @@
+﻿Scope,Recommendation,Reason
+Supervised academic demonstration,APPROVE WITH CONDITIONS,Public or synthetic data and human review
+Exploratory research,APPROVE WITH CONDITIONS,Outputs require scientific verification
+Clinical diagnosis,REJECT,No clinical validation
+Autonomous decision-making,REJECT,Unresolved answer quality failures
+Confidential data processing,REJECT,Production access controls not implemented
+Unrestricted multiuser service,REJECT,"Latency, memory and authorization limitations"

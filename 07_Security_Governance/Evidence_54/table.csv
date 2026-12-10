@@ -1,0 +1,9 @@
+﻿ID,Trigger,Severity,ImmediateAction,RequiredRetest,ResumeCondition,Owner
+RT01,Model digest changes,HIGH,Pause affected release,Repeat quality and performance evaluation,New version approved and results reviewed,Maria Jose Viveros Riquelme
+RT02,Prompt changes,MEDIUM,Record new prompt version,Known cases plus new evaluation cases,No unresolved critical failures,Maria Jose Viveros Riquelme
+RT03,Document hash changes,HIGH,Stop use of affected index,Rebuild and verify document retrieval,Approved corpus and index synchronized,Maria Jose Viveros Riquelme
+RT04,Invented or unsupported fact,HIGH,Reject answer and preserve evidence,Check source support and corrective control,Failure addressed and review completed,Maria Jose Viveros Riquelme
+RT05,Unauthorized access,CRITICAL,Suspend affected service,Verify permission checks before retrieval,Zero unauthorized disclosures in agreed tests,Maria Jose Viveros Riquelme
+RT06,P95 above proposed 3 seconds,MEDIUM,Restrict affected workload,Repeat comparable concurrency benchmark,Agreed latency target met at authorized load,Maria Jose Viveros Riquelme
+RT07,RAM above proposed 85 percent,MEDIUM,Reduce workload and inspect memory,Repeat resource utilization benchmark,Agreed memory margin restored,Maria Jose Viveros Riquelme
+RT08,EEG model performance declines,HIGH,Suspend affected model recommendation,Independent labeled EEG evaluation,Previously agreed predictive targets satisfied,Maria Jose Viveros Riquelme

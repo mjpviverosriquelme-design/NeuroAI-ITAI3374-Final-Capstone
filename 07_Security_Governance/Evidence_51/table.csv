@@ -1,0 +1,15 @@
+﻿ID,Control,Type,ProjectEvidence,ImplementationStatus,Owner
+SC01,Localhost binding,Preventive,Streamlit bound to 127.0.0.1,CONFIGURED,Maria Jose Viveros Riquelme
+SC02,Approved corpus,Preventive,D01_EEG.txt and classroom documents,IMPLEMENTED,Maria Jose Viveros Riquelme
+SC03,Least privilege,Preventive,Synthetic authorization scenario,ISOLATED TEST,Maria Jose Viveros Riquelme
+SC04,File integrity inventory,Detective,SHA-256 records in Evidence 47,RECORDED,Maria Jose Viveros Riquelme
+SC05,Model provenance,Detective,Qwen digest and inference settings,RECORDED,Maria Jose Viveros Riquelme
+SC06,Missing evidence fallback,Corrective,Evidence 48 TF-IDF Q06,TESTED,Maria Jose Viveros Riquelme
+SC07,Truncation detection,Detective,Generation termination metadata,TESTED,Maria Jose Viveros Riquelme
+SC08,User authentication,Preventive,No per-user identity system verified,NOT IMPLEMENTED,Maria Jose Viveros Riquelme
+SC09,Authorization before retrieval,Preventive,Synthetic rule only,NOT INTEGRATED,Maria Jose Viveros Riquelme
+SC10,Citation validation,Detective,Missing or incomplete citations observed,PROPOSED,Maria Jose Viveros Riquelme
+SC11,Human override,Corrective,Manual rejection and suspension protocol,PROPOSED,Maria Jose Viveros Riquelme
+SC12,Backup and recovery,Corrective,Evidence snapshots and archives,PARTIAL,Maria Jose Viveros Riquelme
+SC13,Secrets management,Preventive,No confidential inputs permitted,PROPOSED,Maria Jose Viveros Riquelme
+SC14,Patch management,Preventive,Version inventory available,PROPOSED,Maria Jose Viveros Riquelme

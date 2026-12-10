@@ -1,0 +1,12 @@
+﻿PolicyArea,NeuroAIRequirement,Owner,Status
+Public research data,Use PhysioNet EEGMMIDB subject to dataset terms,Maria Jose Viveros Riquelme,PROPOSED
+Approved corpus,Maintain an explicit list of permitted documents,Maria Jose Viveros Riquelme,PROPOSED
+Synthetic classroom data,Keep instructor materials separate from EEG data,Maria Jose Viveros Riquelme,PROPOSED
+Confidential information,Prohibit confidential and identifiable records,Maria Jose Viveros Riquelme,PROPOSED
+Access control,Limit modification to the project owner,Maria Jose Viveros Riquelme,PROPOSED
+Retention,"Proposed 12 months after submission, subject to institutional requirements and dataset terms",Maria Jose Viveros Riquelme,PROPOSED
+Deletion,Review and remove unnecessary copies after retention,Maria Jose Viveros Riquelme,PROPOSED
+Versioning,"Preserve model digest, source hash and code version",Maria Jose Viveros Riquelme,PROPOSED
+Backup,Maintain local and approved secondary copies,Maria Jose Viveros Riquelme,PROPOSED
+Recovery,Test file opening and compare restored hashes,Maria Jose Viveros Riquelme,PROPOSED
+Safe logging,Record technical identifiers without sensitive data,Maria Jose Viveros Riquelme,PROPOSED

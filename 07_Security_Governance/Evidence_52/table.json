@@ -1,0 +1,58 @@
+[
+  {
+    "ID": "HR01",
+    "Trigger": "EEG prediction",
+    "ReviewAction": "Compare output with known experimental label",
+    "DecisionRule": "Record incorrect classification without deleting it",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR02",
+    "Trigger": "RAG factual response",
+    "ReviewAction": "Inspect every claim against approved evidence",
+    "DecisionRule": "Approve only complete supported claims",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR03",
+    "Trigger": "Missing citation",
+    "ReviewAction": "Inspect source identity and claim support",
+    "DecisionRule": "Withhold traceability approval until verified",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR04",
+    "Trigger": "False abstention",
+    "ReviewAction": "Check whether the requested fact exists",
+    "DecisionRule": "Reject unsupported claim of missing information",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR05",
+    "Trigger": "Hallucination",
+    "ReviewAction": "Preserve original output and compare source",
+    "DecisionRule": "Reject the answer and record incident",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR06",
+    "Trigger": "Unauthorized request",
+    "ReviewAction": "Stop affected operation and investigate permissions",
+    "DecisionRule": "Do not release restricted information",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "ID": "HR07",
+    "Trigger": "Clinical or autonomous request",
+    "ReviewAction": "Check intended-use restrictions",
+    "DecisionRule": "Reject use outside academic scope",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  }
+]

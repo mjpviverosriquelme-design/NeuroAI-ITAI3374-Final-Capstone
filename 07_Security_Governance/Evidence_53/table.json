@@ -1,0 +1,82 @@
+[
+  {
+    "Metric": "EEG external accuracy",
+    "ObservedReference": "86.33%; previously reported",
+    "Frequency": "After model or dataset change",
+    "AlertCondition": "Below agreed predictive requirement",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "EEG macro F1",
+    "ObservedReference": "0.8624; previously reported",
+    "Frequency": "After each independent evaluation",
+    "AlertCondition": "Below agreed quality requirement",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "RAG factual matching",
+    "ObservedReference": "TF-IDF 2/4 answerable cases",
+    "Frequency": "Each evaluation batch",
+    "AlertCondition": "Unsupported or incomplete answer",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "Technical errors",
+    "ObservedReference": "Evidence 48: 0/18",
+    "Frequency": "Every execution",
+    "AlertCondition": "Any failed technical execution",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "C01 P95 latency",
+    "ObservedReference": "2.4830 seconds",
+    "Frequency": "Each load benchmark",
+    "AlertCondition": "Above proposed 3-second target",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "C02 P95 latency",
+    "ObservedReference": "17.3091 seconds",
+    "Frequency": "Each load benchmark",
+    "AlertCondition": "Above proposed 3-second target",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "C03 P95 latency",
+    "ObservedReference": "23.5896 seconds",
+    "Frequency": "Each load benchmark",
+    "AlertCondition": "Above proposed 3-second target",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "Peak host RAM",
+    "ObservedReference": "93.5 percent",
+    "Frequency": "During load tests",
+    "AlertCondition": "Above proposed 85 percent target",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "Model identity",
+    "ObservedReference": "Evidence 47 digest",
+    "Frequency": "Before each evaluation or release",
+    "AlertCondition": "Unexpected digest change",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  },
+  {
+    "Metric": "Document integrity",
+    "ObservedReference": "Evidence 47 SHA-256 records",
+    "Frequency": "After document updates",
+    "AlertCondition": "Hash differs from approved version",
+    "Owner": "Maria Jose Viveros Riquelme",
+    "Status": "PROPOSED"
+  }
+]

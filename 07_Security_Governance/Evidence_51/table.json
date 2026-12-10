@@ -1,0 +1,114 @@
+[
+  {
+    "ID": "SC01",
+    "Control": "Localhost binding",
+    "Type": "Preventive",
+    "ProjectEvidence": "Streamlit bound to 127.0.0.1",
+    "ImplementationStatus": "CONFIGURED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC02",
+    "Control": "Approved corpus",
+    "Type": "Preventive",
+    "ProjectEvidence": "D01_EEG.txt and classroom documents",
+    "ImplementationStatus": "IMPLEMENTED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC03",
+    "Control": "Least privilege",
+    "Type": "Preventive",
+    "ProjectEvidence": "Synthetic authorization scenario",
+    "ImplementationStatus": "ISOLATED TEST",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC04",
+    "Control": "File integrity inventory",
+    "Type": "Detective",
+    "ProjectEvidence": "SHA-256 records in Evidence 47",
+    "ImplementationStatus": "RECORDED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC05",
+    "Control": "Model provenance",
+    "Type": "Detective",
+    "ProjectEvidence": "Qwen digest and inference settings",
+    "ImplementationStatus": "RECORDED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC06",
+    "Control": "Missing evidence fallback",
+    "Type": "Corrective",
+    "ProjectEvidence": "Evidence 48 TF-IDF Q06",
+    "ImplementationStatus": "TESTED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC07",
+    "Control": "Truncation detection",
+    "Type": "Detective",
+    "ProjectEvidence": "Generation termination metadata",
+    "ImplementationStatus": "TESTED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC08",
+    "Control": "User authentication",
+    "Type": "Preventive",
+    "ProjectEvidence": "No per-user identity system verified",
+    "ImplementationStatus": "NOT IMPLEMENTED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC09",
+    "Control": "Authorization before retrieval",
+    "Type": "Preventive",
+    "ProjectEvidence": "Synthetic rule only",
+    "ImplementationStatus": "NOT INTEGRATED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC10",
+    "Control": "Citation validation",
+    "Type": "Detective",
+    "ProjectEvidence": "Missing or incomplete citations observed",
+    "ImplementationStatus": "PROPOSED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC11",
+    "Control": "Human override",
+    "Type": "Corrective",
+    "ProjectEvidence": "Manual rejection and suspension protocol",
+    "ImplementationStatus": "PROPOSED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC12",
+    "Control": "Backup and recovery",
+    "Type": "Corrective",
+    "ProjectEvidence": "Evidence snapshots and archives",
+    "ImplementationStatus": "PARTIAL",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC13",
+    "Control": "Secrets management",
+    "Type": "Preventive",
+    "ProjectEvidence": "No confidential inputs permitted",
+    "ImplementationStatus": "PROPOSED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  },
+  {
+    "ID": "SC14",
+    "Control": "Patch management",
+    "Type": "Preventive",
+    "ProjectEvidence": "Version inventory available",
+    "ImplementationStatus": "PROPOSED",
+    "Owner": "Maria Jose Viveros Riquelme"
+  }
+]

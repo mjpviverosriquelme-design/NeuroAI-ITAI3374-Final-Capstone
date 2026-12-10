@@ -1,0 +1,7 @@
+﻿Evaluation,OriginalStatus,Count,Total,Percent,Meaning
+NeuroAI Failure Tests,FAIL,3,11,27.27,Original recorded status; not independent semantic validation
+NeuroAI Failure Tests,PASS,8,11,72.73,Original recorded status; not independent semantic validation
+Instructor Addendum,UNKNOWN,15,15,100.0,Original recorded status; not independent semantic validation
+Comparative Retrieval,FAIL,8,18,44.44,Original recorded status; not independent semantic validation
+Comparative Retrieval,MATCH,4,18,22.22,Original recorded status; not independent semantic validation
+Comparative Retrieval,ABSTAIN,6,18,33.33,Original recorded status; not independent semantic validation

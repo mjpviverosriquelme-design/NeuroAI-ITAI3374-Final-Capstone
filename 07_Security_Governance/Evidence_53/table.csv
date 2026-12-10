@@ -1,0 +1,11 @@
+﻿Metric,ObservedReference,Frequency,AlertCondition,Owner,Status
+EEG external accuracy,86.33%; previously reported,After model or dataset change,Below agreed predictive requirement,Maria Jose Viveros Riquelme,PROPOSED
+EEG macro F1,0.8624; previously reported,After each independent evaluation,Below agreed quality requirement,Maria Jose Viveros Riquelme,PROPOSED
+RAG factual matching,TF-IDF 2/4 answerable cases,Each evaluation batch,Unsupported or incomplete answer,Maria Jose Viveros Riquelme,PROPOSED
+Technical errors,Evidence 48: 0/18,Every execution,Any failed technical execution,Maria Jose Viveros Riquelme,PROPOSED
+C01 P95 latency,2.4830 seconds,Each load benchmark,Above proposed 3-second target,Maria Jose Viveros Riquelme,PROPOSED
+C02 P95 latency,17.3091 seconds,Each load benchmark,Above proposed 3-second target,Maria Jose Viveros Riquelme,PROPOSED
+C03 P95 latency,23.5896 seconds,Each load benchmark,Above proposed 3-second target,Maria Jose Viveros Riquelme,PROPOSED
+Peak host RAM,93.5 percent,During load tests,Above proposed 85 percent target,Maria Jose Viveros Riquelme,PROPOSED
+Model identity,Evidence 47 digest,Before each evaluation or release,Unexpected digest change,Maria Jose Viveros Riquelme,PROPOSED
+Document integrity,Evidence 47 SHA-256 records,After document updates,Hash differs from approved version,Maria Jose Viveros Riquelme,PROPOSED

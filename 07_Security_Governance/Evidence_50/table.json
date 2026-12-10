@@ -1,0 +1,50 @@
+[
+  {
+    "Activity": "Model development",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "None assigned",
+    "Informed": "Instructor if relevant",
+    "Status": "PROPOSED"
+  },
+  {
+    "Activity": "Data governance",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "None assigned",
+    "Informed": "None assigned",
+    "Status": "PROPOSED"
+  },
+  {
+    "Activity": "Security management",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "None assigned",
+    "Informed": "None assigned",
+    "Status": "PROPOSED"
+  },
+  {
+    "Activity": "Human review",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "Independent reviewer not assigned",
+    "Informed": "None assigned",
+    "Status": "PROPOSED"
+  },
+  {
+    "Activity": "Incident response",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "None assigned",
+    "Informed": "Instructor if coursework affected",
+    "Status": "PROPOSED"
+  },
+  {
+    "Activity": "Academic release decision",
+    "Responsible": "Maria Jose Viveros Riquelme",
+    "Accountable": "Maria Jose Viveros Riquelme",
+    "Consulted": "None assigned",
+    "Informed": "Instructor if relevant",
+    "Status": "PROPOSED"
+  }
+]

@@ -1,0 +1,7 @@
+﻿Risk,ProjectEvidence,ObservedConsequence,Interpretation
+False abstention,"NeuroAI S01, S05 and S06",Available EEG facts were omitted,Correct retrieval did not ensure a usable answer
+Unsupported generation,Addendum D10,Invented inspection interval,The answer requires rejection and escalation
+Incomplete answer,Addendum H01,Only part of the requested information returned,Completeness must be reviewed separately
+Semantic misgrounding,Addendum H03,Temperature reported as warranty information,Retrieved text was used in the wrong context
+Retrieval ranking,Evidence 48 Q03,Lexical method ranked relevant source second,Ranking can differ without changing top-2 hit rate
+Application abstention,Evidence 48 TF-IDF Q06,No lexical match and no model inference,Rule-based response is not learned inference

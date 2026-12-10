@@ -1,0 +1,50 @@
+[
+  {
+    "Evaluation": "NeuroAI Failure Tests",
+    "OriginalStatus": "FAIL",
+    "Count": 3,
+    "Total": 11,
+    "Percent": 27.27,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  },
+  {
+    "Evaluation": "NeuroAI Failure Tests",
+    "OriginalStatus": "PASS",
+    "Count": 8,
+    "Total": 11,
+    "Percent": 72.73,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  },
+  {
+    "Evaluation": "Instructor Addendum",
+    "OriginalStatus": "UNKNOWN",
+    "Count": 15,
+    "Total": 15,
+    "Percent": 100.0,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  },
+  {
+    "Evaluation": "Comparative Retrieval",
+    "OriginalStatus": "FAIL",
+    "Count": 8,
+    "Total": 18,
+    "Percent": 44.44,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  },
+  {
+    "Evaluation": "Comparative Retrieval",
+    "OriginalStatus": "MATCH",
+    "Count": 4,
+    "Total": 18,
+    "Percent": 22.22,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  },
+  {
+    "Evaluation": "Comparative Retrieval",
+    "OriginalStatus": "ABSTAIN",
+    "Count": 6,
+    "Total": 18,
+    "Percent": 33.33,
+    "Meaning": "Original recorded status; not independent semantic validation"
+  }
+]

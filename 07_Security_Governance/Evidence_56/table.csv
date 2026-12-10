@@ -1,0 +1,9 @@
+﻿Function,NISTReference,NeuroAIApplication,Evidence,Status
+GOVERN,GOVERN 2,Define accountable owner and role boundaries,Evidence 50,DESIGNED
+GOVERN,GOVERN 1,Define approved use and data policies,Evidence 55,DESIGNED
+MAP,MAP 1,Define academic purpose and intended users,Project requirements,DOCUMENTED
+MAP,MAP 5,Identify consequences of unsupported answers,Evidence 49,DOCUMENTED
+MEASURE,MEASURE 2,"Evaluate quality, performance and failures","EEG, RAG, Addendum and concurrency",EXPERIMENTAL
+MEASURE,MEASURE 3,Track observed and emerging risks,Evidence 53,DESIGNED
+MANAGE,MANAGE 1,Prioritize risk treatment and release decisions,Evidence 51 and 56,PROPOSED
+MANAGE,MANAGE 4,"Plan monitoring, incidents and recovery",Evidence 52 and 54,PROPOSED
