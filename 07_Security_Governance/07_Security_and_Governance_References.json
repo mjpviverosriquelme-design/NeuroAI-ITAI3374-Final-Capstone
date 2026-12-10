@@ -1,0 +1,26 @@
+[
+  {
+    "Source": "NIST AI RMF 1.0",
+    "Year": 2023,
+    "Reference": "https://doi.org/10.6028/NIST.AI.100-1"
+  },
+  {
+    "Source": "Module 07 Security and Verification Addendum",
+    "Year": 2026,
+    "Reference": "ITAI 3374, page 3"
+  },
+  {
+    "Source": "Module 08 Capstone Preparation Addendum",
+    "Year": 2026,
+    "Reference": "ITAI 3374, pages 3-4"
+  },
+  {
+    "Source": "ITAI 3374 Final Review Class Lecture",
+    "Year": 2026,
+    "Reference": "Slides 23, 25, 26 and 33"
+  },
+  {
+    "Source": "PhysioNet EEGMMIDB",
+    "Reference": "https://physionet.org/content/eegmmidb/1.0.0/"
+  }
+]
