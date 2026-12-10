@@ -1,0 +1,11 @@
+check_id,requirement,evidence_reference,status,observed_result,remaining_action
+R01,Local integrated navigation,D01/D06/D07,OBSERVED HISTORICALLY,Three modules visible in one application; recording at localhost:8512.,Fresh checkout and launch not demonstrated.
+R02,EEG sample and both models,D01/D02/D03/D10,OBSERVED HISTORICALLY,"CPU inference, incorrect results and separate prior correct fine-tuned result.",Original ZIP required; run on current revision.
+R03,Invalid input,D04,OBSERVED DEMO CONTROL,Invalid image rejected; UI says no model called.,Repeat test; review execution logs.
+R04,Unauthorized access,D05,SIMULATED,Demonstration policy denies access.,Not production authentication/authorization.
+R05,RAG retrieval,D06,OBSERVED HISTORICALLY,D01_C04; relevant facts 64 channels and 160 Hz.,Repeat on approved corpus and model.
+R06,RAG factual generation,D06,FAIL — INCOMPLETE,Model called; final answer omits requested facts.,Correct prompt/response validation; retest.
+R07,Saved metrics dashboard,D07/D08/D09,OBSERVED HISTORICALLY,"Acceptance, concurrency, resource and addendum tables displayed.",Current manifest differs from recorded version; verify current display.
+R08,Reproduction on current Git revision,Folder 12 README,PENDING,Paths and dependency list documented in current repository.,Install from clean checkout; record versions and output.
+R09,Public deployment,None,NOT VERIFIED,Local demonstration only.,No public deployment approval.
+R10,Independent human semantic review,Folder 07,PENDING,44 historical worksheet verdicts pending per prior audit.,Complete independent review; preserve failures.

@@ -1,0 +1,10 @@
+criterion_id,metric,operator,proposed_target,observed_value,unit,status,evidence_type
+AC01,EEG external accuracy,>=,80,86.33,%,PASS,Historical experimental result
+AC02,Macro F1 score,>=,0.8,0.8624,score,PASS,Historical experimental result
+AC03,C01 P95 latency,<=,3,2.483,s,PASS,Historical experimental result
+AC04,C02 P95 latency,<=,3,17.3091,s,FAIL,Historical experimental result
+AC05,C03 P95 latency,<=,3,23.5896,s,FAIL,Historical experimental result
+AC06,Addendum factual pass rate,>=,90,60,%,FAIL,Preliminary factual review
+AC07,Technical error rate,<=,1,0,%,PASS,Historical experimental result
+AC08,Peak host RAM,<=,85,93.5,%,FAIL,Historical experimental result
+AC09,Three-year estimated TCO,<=,1000,611.48,USD,PASS,Planning cost estimate
