@@ -1,0 +1,284 @@
+{
+  "primarily": [
+    "D01_C01"
+  ],
+  "scalp": [
+    "D01_C01"
+  ],
+  "electrodes": [
+    "D01_C01"
+  ],
+  "placed": [
+    "D01_C01"
+  ],
+  "definition": [
+    "D01_C01"
+  ],
+  "eeg": [
+    "D01_C01",
+    "D01_C02",
+    "D01_C03",
+    "D01_C04"
+  ],
+  "the": [
+    "D01_C01"
+  ],
+  "for": [
+    "D01_C01"
+  ],
+  "technique": [
+    "D01_C01"
+  ],
+  "electrical": [
+    "D01_C01"
+  ],
+  "neuronal": [
+    "D01_C01"
+  ],
+  "electroencephalography": [
+    "D01_C01"
+  ],
+  "that": [
+    "D01_C01"
+  ],
+  "reflect": [
+    "D01_C01"
+  ],
+  "measured": [
+    "D01_C01"
+  ],
+  "in": [
+    "D01_C01",
+    "D01_C03"
+  ],
+  "records": [
+    "D01_C01"
+  ],
+  "populations": [
+    "D01_C01"
+  ],
+  "non": [
+    "D01_C01"
+  ],
+  "are": [
+    "D01_C01"
+  ],
+  "and": [
+    "D01_C01",
+    "D01_C02",
+    "D01_C03"
+  ],
+  "microvolts": [
+    "D01_C01"
+  ],
+  "stands": [
+    "D01_C01"
+  ],
+  "a": [
+    "D01_C01"
+  ],
+  "typically": [
+    "D01_C01"
+  ],
+  "activity": [
+    "D01_C01",
+    "D01_C02"
+  ],
+  "synchronized": [
+    "D01_C01"
+  ],
+  "neurophysiological": [
+    "D01_C01"
+  ],
+  "cortical": [
+    "D01_C01"
+  ],
+  "through": [
+    "D01_C01",
+    "D01_C03"
+  ],
+  "brain": [
+    "D01_C01",
+    "D01_C02"
+  ],
+  "is": [
+    "D01_C01"
+  ],
+  "invasive": [
+    "D01_C01"
+  ],
+  "of": [
+    "D01_C01"
+  ],
+  "signals": [
+    "D01_C01"
+  ],
+  "on": [
+    "D01_C01"
+  ],
+  "states": [
+    "D01_C02"
+  ],
+  "allows": [
+    "D01_C02"
+  ],
+  "about": [
+    "D01_C02"
+  ],
+  "cognitive": [
+    "D01_C02"
+  ],
+  "physiological": [
+    "D01_C02"
+  ],
+  "over": [
+    "D01_C02"
+  ],
+  "researchers": [
+    "D01_C02"
+  ],
+  "information": [
+    "D01_C02"
+  ],
+  "different": [
+    "D01_C02"
+  ],
+  "provides": [
+    "D01_C02"
+  ],
+  "scientific": [
+    "D01_C02"
+  ],
+  "investigate": [
+    "D01_C02",
+    "D01_C03"
+  ],
+  "time": [
+    "D01_C02"
+  ],
+  "to": [
+    "D01_C02",
+    "D01_C03"
+  ],
+  "importance": [
+    "D01_C02"
+  ],
+  "between": [
+    "D01_C03"
+  ],
+  "uses": [
+    "D01_C03"
+  ],
+  "eyes": [
+    "D01_C03"
+  ],
+  "application": [
+    "D01_C03"
+  ],
+  "neuroai": [
+    "D01_C03",
+    "D01_C05"
+  ],
+  "recordings": [
+    "D01_C03",
+    "D01_C04"
+  ],
+  "closed": [
+    "D01_C03"
+  ],
+  "electrophysiological": [
+    "D01_C03"
+  ],
+  "conditions": [
+    "D01_C03"
+  ],
+  "differences": [
+    "D01_C03"
+  ],
+  "learning": [
+    "D01_C03"
+  ],
+  "deep": [
+    "D01_C03"
+  ],
+  "open": [
+    "D01_C03"
+  ],
+  "sampling": [
+    "D01_C04"
+  ],
+  "channels": [
+    "D01_C04"
+  ],
+  "spectrograms": [
+    "D01_C04"
+  ],
+  "dataset": [
+    "D01_C04",
+    "D01_C05"
+  ],
+  "hz": [
+    "D01_C04"
+  ],
+  "experimental": [
+    "D01_C04",
+    "D01_C05"
+  ],
+  "64": [
+    "D01_C04"
+  ],
+  "160": [
+    "D01_C04"
+  ],
+  "30": [
+    "D01_C04"
+  ],
+  "60": [
+    "D01_C04"
+  ],
+  "900": [
+    "D01_C04"
+  ],
+  "frequency": [
+    "D01_C04"
+  ],
+  "participants": [
+    "D01_C04"
+  ],
+  "report": [
+    "D01_C05"
+  ],
+  "sources": [
+    "D01_C05"
+  ],
+  "results": [
+    "D01_C05"
+  ],
+  "capstone": [
+    "D01_C05"
+  ],
+  "physionet": [
+    "D01_C05"
+  ],
+  "1": [
+    "D01_C05"
+  ],
+  "0": [
+    "D01_C05"
+  ],
+  "org": [
+    "D01_C05"
+  ],
+  "content": [
+    "D01_C05"
+  ],
+  "final": [
+    "D01_C05"
+  ],
+  "eegmmidb": [
+    "D01_C05"
+  ],
+  "https": [
+    "D01_C05"
+  ]
+}

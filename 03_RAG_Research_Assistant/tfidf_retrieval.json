@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "D01_C04",
+    "document_id": "D01",
+    "section": "EXPERIMENTAL DATASET",
+    "content": "Participants: 30\nEEG recordings: 60\nSpectrograms: 900\nEEG channels: 64\nSampling frequency: 160 Hz",
+    "source_file": "D01_EEG.txt",
+    "cosine_similarity": 0.5291708766334386
+  },
+  {
+    "chunk_id": "D01_C01",
+    "document_id": "D01",
+    "section": "DEFINITION",
+    "content": "EEG stands for Electroencephalography.\n\nElectroencephalography is a non-invasive\nneurophysiological technique that records the\nelectrical activity of the brain through electrodes\nplaced on the scalp.\n\nEEG signals primarily reflect the synchronized\nelectrical activity of cortical neuronal populations\nand are typically measured in microvolts.",
+    "source_file": "D01_EEG.txt",
+    "cosine_similarity": 0.061113153785277013
+  },
+  {
+    "chunk_id": "D01_C02",
+    "document_id": "D01",
+    "section": "SCIENTIFIC IMPORTANCE",
+    "content": "EEG provides information about brain activity\nover time and allows researchers to investigate\ndifferent physiological and cognitive states.",
+    "source_file": "D01_EEG.txt",
+    "cosine_similarity": 0.04783766720051157
+  },
+  {
+    "chunk_id": "D01_C03",
+    "document_id": "D01",
+    "section": "APPLICATION IN NEUROAI",
+    "content": "NeuroAI uses EEG recordings to investigate\nelectrophysiological differences between eyes-open\nand eyes-closed conditions through deep learning.",
+    "source_file": "D01_EEG.txt",
+    "cosine_similarity": 0.04199086145239378
+  },
+  {
+    "chunk_id": "D01_C05",
+    "document_id": "D01",
+    "section": "SOURCES",
+    "content": "Dataset:\nhttps://physionet.org/content/eegmmidb/1.0.0/\n\nExperimental results:\nNeuroAI Final Capstone Report.",
+    "source_file": "D01_EEG.txt",
+    "cosine_similarity": 0.0
+  }
+]
