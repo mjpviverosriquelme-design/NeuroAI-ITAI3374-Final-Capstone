@@ -1,0 +1,23 @@
+[
+  {
+    "Concurrent": 1,
+    "P95Growth_x": 1.0,
+    "ThroughputChange_pct": 0.0,
+    "ParallelEfficiency": "NOT MEASURED",
+    "EvidenceType": "Historical derived comparison"
+  },
+  {
+    "Concurrent": 5,
+    "P95Growth_x": 6.971,
+    "ThroughputChange_pct": -13.1845,
+    "ParallelEfficiency": "NOT MEASURED",
+    "EvidenceType": "Historical derived comparison"
+  },
+  {
+    "Concurrent": 10,
+    "P95Growth_x": 9.5004,
+    "ThroughputChange_pct": 2.9377,
+    "ParallelEfficiency": "NOT MEASURED",
+    "EvidenceType": "Historical derived comparison"
+  }
+]

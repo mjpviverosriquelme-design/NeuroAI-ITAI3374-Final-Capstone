@@ -1,0 +1,86 @@
+[
+  {
+    "ParallelFraction_pct": 50.0,
+    "ProcessingUnits": 1,
+    "IdealSpeedup_x": 1.0,
+    "ParallelEfficiency_pct": 100.0,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 50.0,
+    "ProcessingUnits": 2,
+    "IdealSpeedup_x": 1.3333,
+    "ParallelEfficiency_pct": 66.6667,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 50.0,
+    "ProcessingUnits": 4,
+    "IdealSpeedup_x": 1.6,
+    "ParallelEfficiency_pct": 40.0,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 50.0,
+    "ProcessingUnits": 8,
+    "IdealSpeedup_x": 1.7778,
+    "ParallelEfficiency_pct": 22.2222,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 80.0,
+    "ProcessingUnits": 1,
+    "IdealSpeedup_x": 1.0,
+    "ParallelEfficiency_pct": 100.0,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 80.0,
+    "ProcessingUnits": 2,
+    "IdealSpeedup_x": 1.6667,
+    "ParallelEfficiency_pct": 83.3333,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 80.0,
+    "ProcessingUnits": 4,
+    "IdealSpeedup_x": 2.5,
+    "ParallelEfficiency_pct": 62.5,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 80.0,
+    "ProcessingUnits": 8,
+    "IdealSpeedup_x": 3.3333,
+    "ParallelEfficiency_pct": 41.6667,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 95.0,
+    "ProcessingUnits": 1,
+    "IdealSpeedup_x": 1.0,
+    "ParallelEfficiency_pct": 100.0,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 95.0,
+    "ProcessingUnits": 2,
+    "IdealSpeedup_x": 1.9048,
+    "ParallelEfficiency_pct": 95.2381,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 95.0,
+    "ProcessingUnits": 4,
+    "IdealSpeedup_x": 3.4783,
+    "ParallelEfficiency_pct": 86.9565,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction_pct": 95.0,
+    "ProcessingUnits": 8,
+    "IdealSpeedup_x": 5.9259,
+    "ParallelEfficiency_pct": 74.0741,
+    "Status": "THEORETICAL SCENARIO"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "Concept": "Speedup",
+    "Formula": "S(p) = T1 / Tp",
+    "Variables": "T1 = serial time; Tp = parallel time",
+    "Unit": "ratio"
+  },
+  {
+    "Concept": "Parallel efficiency",
+    "Formula": "E(p) = S(p) / p * 100",
+    "Variables": "p = equivalent processing units",
+    "Unit": "%"
+  },
+  {
+    "Concept": "Total parallel overhead",
+    "Formula": "To = p * Tp - T1",
+    "Variables": "Same workload and equivalent processing units",
+    "Unit": "processor-seconds"
+  },
+  {
+    "Concept": "Communication time",
+    "Formula": "Tc = alpha + D / B",
+    "Variables": "alpha = fixed latency; D = bytes; B = bytes/s",
+    "Unit": "seconds"
+  },
+  {
+    "Concept": "Synchronization waiting",
+    "Formula": "Wi = Tmax - Ti",
+    "Variables": "Ti = worker completion time at a barrier",
+    "Unit": "seconds"
+  },
+  {
+    "Concept": "Amdahl's Law",
+    "Formula": "S(p) = 1 / ((1-f) + f/p)",
+    "Variables": "f = parallelizable fraction; p = processing units",
+    "Unit": "ratio"
+  },
+  {
+    "Concept": "Ideal replica capacity",
+    "Formula": "Qn = n * Q1",
+    "Variables": "n = independent equivalent workers",
+    "Unit": "requests/s"
+  }
+]
