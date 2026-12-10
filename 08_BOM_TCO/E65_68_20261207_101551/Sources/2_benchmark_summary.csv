@@ -1,0 +1,14 @@
+﻿Metric,Value,Unit
+First-after-unload wall time,4.8368,s
+Verified model unload,True,Boolean
+Valid warm runs,5,of 5
+Warm median,2.0572,s
+Warm minimum,2.0269,s
+Warm maximum,2.08,s
+Warm range width,0.0531,s
+First/warm median ratio,2.3512,x
+Warm median token rate,23.7364,tokens/s
+Peak sampled host RAM,85.6,%
+Resource samples,63,observations
+Same model digest,True,Boolean
+TTFT,NOT MEASURED,N/A

@@ -1,0 +1,4 @@
+﻿Configuration,Computer,Backup,UPS,Power_W,Maintenance,Cloud,Software,CostBasis,PowerBasis
+Reuse,0,80,0,45,150,360,0,Historical planning estimate,"Assumed, not measured"
+Dedicated,1500,100,150,300,300,0,0,Historical planning estimate,"Assumed, not measured"
+Research,6000,200,300,650,750,0,0,Historical planning estimate,"Assumed, not measured"

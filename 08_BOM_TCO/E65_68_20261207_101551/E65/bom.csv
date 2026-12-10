@@ -1,0 +1,13 @@
+﻿Component,A_Reuse,B_Dedicated,C_Research
+CPU,Intel i5-8365U,Ryzen 7 7700X,Ryzen 9 9950X
+GPU,CPU / Colab T4,RTX 5060 Ti 16GB,RTX 5090 32GB
+RAM,8 GB existing,32 GB,64 GB
+Storage,Existing SSD,1 TB NVMe,2 TB NVMe
+Network,Existing link,1 Gbps target,2.5 Gbps target
+OS,Windows 11,Windows/Linux,Linux
+EEG stack,PyTorch/Colab,PyTorch/CUDA,PyTorch/CUDA
+RAG stack,Ollama/Qwen/TF-IDF,Ollama/Qwen/TF-IDF,Ollama/Qwen/TF-IDF
+Interface,Streamlit,Streamlit,Streamlit
+Cooling,Existing laptop,Active cooling,High-performance cooling
+Support,Self-managed,Warranty allowance,Technical support
+Validation,Academic prototype tested,Untested proposal,Untested proposal

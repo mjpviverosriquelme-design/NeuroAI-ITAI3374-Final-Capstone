@@ -1,0 +1,18 @@
+{
+  "Recommendation": "A - Reuse",
+  "ThreeYearTCO_USD": 611.48,
+  "Savings_vs_Dedicated_pct": 72.12,
+  "Savings_vs_Research_pct": 91.91,
+  "Scope": "Supervised academic EEG and RAG prototype",
+  "Status": "Conditional recommendation",
+  "Limitations": [
+    "All acquisition costs are planning estimates, not supplier quotations.",
+    "Power consumption is assumed, not measured.",
+    "Alternative workstations have not been benchmarked.",
+    "Taxes, labor, inflation and residual value are excluded.",
+    "Additional software and network fees are assumed zero.",
+    "Cloud budget covers optional EEG processing, not local Qwen API usage.",
+    "No unrestricted multiuser or clinical deployment is approved.",
+    "Hardware compatibility, current pricing and warranty require verification."
+  ]
+}

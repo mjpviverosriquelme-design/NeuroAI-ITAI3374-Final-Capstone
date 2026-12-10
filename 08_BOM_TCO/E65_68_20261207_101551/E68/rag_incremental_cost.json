@@ -1,0 +1,32 @@
+[
+  {
+    "Component": "Local Qwen API",
+    "Cost": "0 external token fees assumed",
+    "Basis": "Local Ollama inference"
+  },
+  {
+    "Component": "Existing Qwen model",
+    "Cost": "0 additional acquisition",
+    "Basis": "Model already installed"
+  },
+  {
+    "Component": "Software",
+    "Cost": "0 additional license fees assumed",
+    "Basis": "Existing academic stack"
+  },
+  {
+    "Component": "Electricity",
+    "Cost": "Not separately measured",
+    "Basis": "Included only through assumed combined active power"
+  },
+  {
+    "Component": "RAM expansion",
+    "Cost": "Not purchased",
+    "Basis": "Conditional future investment"
+  },
+  {
+    "Component": "Security administration",
+    "Cost": "Not quantified",
+    "Basis": "Labor excluded from original TCO"
+  }
+]

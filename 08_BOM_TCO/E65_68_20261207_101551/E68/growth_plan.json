@@ -1,0 +1,32 @@
+[
+  {
+    "Stage": 0,
+    "Decision": "Reuse current hardware",
+    "Evidence": "Single-client P95 2.483 s",
+    "Condition": "Supervised academic use only"
+  },
+  {
+    "Stage": 1,
+    "Decision": "Evaluate RAM upgrade",
+    "Evidence": "Peak host RAM 93.5%",
+    "Condition": "Confirm repeated memory pressure and compatibility"
+  },
+  {
+    "Stage": 2,
+    "Decision": "Evaluate GPU workstation",
+    "Evidence": "EEG GPU speedup 65.8899x",
+    "Condition": "Confirm representative workload and cost benefit"
+  },
+  {
+    "Stage": 3,
+    "Decision": "Evaluate independent RAG workers",
+    "Evidence": "P95 23.5896 s at 10 concurrent requests",
+    "Condition": "Confirm sustained demand and implement authorization"
+  },
+  {
+    "Stage": 4,
+    "Decision": "Evaluate storage/network expansion",
+    "Evidence": "EEG archive 189.1917 MiB uncompressed",
+    "Condition": "Confirm actual data movement bottleneck"
+  }
+]

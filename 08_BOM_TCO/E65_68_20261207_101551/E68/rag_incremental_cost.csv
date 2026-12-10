@@ -1,0 +1,7 @@
+﻿Component,Cost,Basis
+Local Qwen API,0 external token fees assumed,Local Ollama inference
+Existing Qwen model,0 additional acquisition,Model already installed
+Software,0 additional license fees assumed,Existing academic stack
+Electricity,Not separately measured,Included only through assumed combined active power
+RAM expansion,Not purchased,Conditional future investment
+Security administration,Not quantified,Labor excluded from original TCO

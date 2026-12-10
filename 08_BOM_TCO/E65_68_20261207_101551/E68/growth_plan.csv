@@ -1,0 +1,6 @@
+﻿Stage,Decision,Evidence,Condition
+0,Reuse current hardware,Single-client P95 2.483 s,Supervised academic use only
+1,Evaluate RAM upgrade,Peak host RAM 93.5%,Confirm repeated memory pressure and compatibility
+2,Evaluate GPU workstation,EEG GPU speedup 65.8899x,Confirm representative workload and cost benefit
+3,Evaluate independent RAG workers,P95 23.5896 s at 10 concurrent requests,Confirm sustained demand and implement authorization
+4,Evaluate storage/network expansion,EEG archive 189.1917 MiB uncompressed,Confirm actual data movement bottleneck

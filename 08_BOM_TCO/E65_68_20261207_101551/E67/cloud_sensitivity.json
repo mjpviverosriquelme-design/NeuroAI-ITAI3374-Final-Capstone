@@ -1,0 +1,26 @@
+[
+  {
+    "Cloud_3yr_USD": 0,
+    "Cloud_monthly_USD": 0.0,
+    "TCO_USD": 251.48,
+    "Status": "Conditional planning scenario"
+  },
+  {
+    "Cloud_3yr_USD": 180,
+    "Cloud_monthly_USD": 5.0,
+    "TCO_USD": 431.48,
+    "Status": "Conditional planning scenario"
+  },
+  {
+    "Cloud_3yr_USD": 360,
+    "Cloud_monthly_USD": 10.0,
+    "TCO_USD": 611.48,
+    "Status": "Conditional planning scenario"
+  },
+  {
+    "Cloud_3yr_USD": 720,
+    "Cloud_monthly_USD": 20.0,
+    "TCO_USD": 971.48,
+    "Status": "Conditional planning scenario"
+  }
+]

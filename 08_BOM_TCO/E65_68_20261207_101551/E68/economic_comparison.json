@@ -1,0 +1,23 @@
+[
+  {
+    "Configuration": "Reuse",
+    "TCO_USD": 611.48,
+    "ExtraCost_USD": 0.0,
+    "ReuseSavings_pct": 0.0,
+    "TCO_multiple": 1.0
+  },
+  {
+    "Configuration": "Dedicated",
+    "TCO_USD": 2193.19,
+    "ExtraCost_USD": 1581.71,
+    "ReuseSavings_pct": 72.12,
+    "TCO_multiple": 3.5867
+  },
+  {
+    "Configuration": "Research",
+    "TCO_USD": 7560.25,
+    "ExtraCost_USD": 6948.77,
+    "ReuseSavings_pct": 91.91,
+    "TCO_multiple": 12.3639
+  }
+]

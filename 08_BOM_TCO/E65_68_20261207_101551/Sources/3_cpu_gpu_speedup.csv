@@ -1,0 +1,3 @@
+﻿Model,CPU_ms,GPU_ms,Speedup_x,LatencyReduction_pct,CPU_img_s,GPU_img_s,BatchSize,EvidenceType
+Baseline,1688.324,36.432,46.3418,97.8421,18.954,878.36,32,Historical measured result
+Fine-Tuning,1792.865,27.21,65.8899,98.4823,17.849,1176.041,32,Historical measured result

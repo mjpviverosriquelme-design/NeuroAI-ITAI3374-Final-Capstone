@@ -1,0 +1,4 @@
+﻿Configuration,Hours_day,Days_year,Years,Total_hours,Power_W,Rate_USD_kWh,Energy_kWh,CAPEX_USD,Electricity_USD,Maintenance_USD,Cloud_USD,Software_USD,OPEX_USD,TCO_USD,Annual_USD,Monthly_USD
+Reuse,4,250,3,3000,45,0.1591,135.0,80.0,21.48,150,360,0,531.48,611.48,203.83,16.99
+Dedicated,4,250,3,3000,300,0.1591,900.0,1750.0,143.19,300,0,0,443.19,2193.19,731.06,60.92
+Research,4,250,3,3000,650,0.1591,1950.0,6500.0,310.25,750,0,0,1060.25,7560.25,2520.08,210.01

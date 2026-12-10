@@ -1,0 +1,27 @@
+[
+  {
+    "Source": "Original budget",
+    "Reference": "NeuroAI_BOM_TCO.xlsx",
+    "Status": "Historical planning estimates"
+  },
+  {
+    "Source": "Original report",
+    "Reference": "NeuroAI_Final_Capstone_Report.pdf",
+    "Status": "Historical budget"
+  },
+  {
+    "Source": "AMD specifications",
+    "Reference": "https://www.amd.com/",
+    "Status": "Manufacturer reference; procurement verification pending"
+  },
+  {
+    "Source": "NVIDIA specifications",
+    "Reference": "https://www.nvidia.com/",
+    "Status": "Manufacturer reference; procurement verification pending"
+  },
+  {
+    "Source": "Electricity",
+    "Reference": "https://www.eia.gov/electricity/monthly/",
+    "Status": "Historical planning rate retained; current tariff unverified"
+  }
+]

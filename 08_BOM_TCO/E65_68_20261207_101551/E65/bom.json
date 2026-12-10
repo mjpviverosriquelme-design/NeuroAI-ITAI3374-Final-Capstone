@@ -1,0 +1,74 @@
+[
+  {
+    "Component": "CPU",
+    "A_Reuse": "Intel i5-8365U",
+    "B_Dedicated": "Ryzen 7 7700X",
+    "C_Research": "Ryzen 9 9950X"
+  },
+  {
+    "Component": "GPU",
+    "A_Reuse": "CPU / Colab T4",
+    "B_Dedicated": "RTX 5060 Ti 16GB",
+    "C_Research": "RTX 5090 32GB"
+  },
+  {
+    "Component": "RAM",
+    "A_Reuse": "8 GB existing",
+    "B_Dedicated": "32 GB",
+    "C_Research": "64 GB"
+  },
+  {
+    "Component": "Storage",
+    "A_Reuse": "Existing SSD",
+    "B_Dedicated": "1 TB NVMe",
+    "C_Research": "2 TB NVMe"
+  },
+  {
+    "Component": "Network",
+    "A_Reuse": "Existing link",
+    "B_Dedicated": "1 Gbps target",
+    "C_Research": "2.5 Gbps target"
+  },
+  {
+    "Component": "OS",
+    "A_Reuse": "Windows 11",
+    "B_Dedicated": "Windows/Linux",
+    "C_Research": "Linux"
+  },
+  {
+    "Component": "EEG stack",
+    "A_Reuse": "PyTorch/Colab",
+    "B_Dedicated": "PyTorch/CUDA",
+    "C_Research": "PyTorch/CUDA"
+  },
+  {
+    "Component": "RAG stack",
+    "A_Reuse": "Ollama/Qwen/TF-IDF",
+    "B_Dedicated": "Ollama/Qwen/TF-IDF",
+    "C_Research": "Ollama/Qwen/TF-IDF"
+  },
+  {
+    "Component": "Interface",
+    "A_Reuse": "Streamlit",
+    "B_Dedicated": "Streamlit",
+    "C_Research": "Streamlit"
+  },
+  {
+    "Component": "Cooling",
+    "A_Reuse": "Existing laptop",
+    "B_Dedicated": "Active cooling",
+    "C_Research": "High-performance cooling"
+  },
+  {
+    "Component": "Support",
+    "A_Reuse": "Self-managed",
+    "B_Dedicated": "Warranty allowance",
+    "C_Research": "Technical support"
+  },
+  {
+    "Component": "Validation",
+    "A_Reuse": "Academic prototype tested",
+    "B_Dedicated": "Untested proposal",
+    "C_Research": "Untested proposal"
+  }
+]

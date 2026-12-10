@@ -1,0 +1,38 @@
+[
+  {
+    "Configuration": "Reuse",
+    "Computer": 0,
+    "Backup": 80,
+    "UPS": 0,
+    "Power_W": 45,
+    "Maintenance": 150,
+    "Cloud": 360,
+    "Software": 0,
+    "CostBasis": "Historical planning estimate",
+    "PowerBasis": "Assumed, not measured"
+  },
+  {
+    "Configuration": "Dedicated",
+    "Computer": 1500,
+    "Backup": 100,
+    "UPS": 150,
+    "Power_W": 300,
+    "Maintenance": 300,
+    "Cloud": 0,
+    "Software": 0,
+    "CostBasis": "Historical planning estimate",
+    "PowerBasis": "Assumed, not measured"
+  },
+  {
+    "Configuration": "Research",
+    "Computer": 6000,
+    "Backup": 200,
+    "UPS": 300,
+    "Power_W": 650,
+    "Maintenance": 750,
+    "Cloud": 0,
+    "Software": 0,
+    "CostBasis": "Historical planning estimate",
+    "PowerBasis": "Assumed, not measured"
+  }
+]

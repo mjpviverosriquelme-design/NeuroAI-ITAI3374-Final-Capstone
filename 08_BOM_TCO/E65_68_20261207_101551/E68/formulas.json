@@ -1,0 +1,30 @@
+[
+  {
+    "Concept": "CAPEX",
+    "Formula": "Computer + Backup + UPS"
+  },
+  {
+    "Concept": "Operating hours",
+    "Formula": "Hours/day * Days/year * 3"
+  },
+  {
+    "Concept": "Energy kWh",
+    "Formula": "Power W / 1000 * Operating hours"
+  },
+  {
+    "Concept": "Electricity",
+    "Formula": "Energy kWh * USD/kWh"
+  },
+  {
+    "Concept": "OPEX",
+    "Formula": "Electricity + Maintenance + Cloud + Software"
+  },
+  {
+    "Concept": "TCO",
+    "Formula": "CAPEX + OPEX"
+  },
+  {
+    "Concept": "Savings",
+    "Formula": "(Alternative TCO - Reuse TCO) / Alternative TCO * 100"
+  }
+]

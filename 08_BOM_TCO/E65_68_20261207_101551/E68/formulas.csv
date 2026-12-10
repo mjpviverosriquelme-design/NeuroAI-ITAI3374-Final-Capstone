@@ -1,0 +1,8 @@
+﻿Concept,Formula
+CAPEX,Computer + Backup + UPS
+Operating hours,Hours/day * Days/year * 3
+Energy kWh,Power W / 1000 * Operating hours
+Electricity,Energy kWh * USD/kWh
+OPEX,Electricity + Maintenance + Cloud + Software
+TCO,CAPEX + OPEX
+Savings,(Alternative TCO - Reuse TCO) / Alternative TCO * 100

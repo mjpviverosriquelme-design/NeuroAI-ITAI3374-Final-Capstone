@@ -1,0 +1,23 @@
+[
+  {
+    "Configuration": "Reuse",
+    "Original_USD": 611.48,
+    "Recalculated_USD": 611.48,
+    "Difference_USD": 0.0,
+    "Status": "MATCH"
+  },
+  {
+    "Configuration": "Dedicated",
+    "Original_USD": 2193.19,
+    "Recalculated_USD": 2193.19,
+    "Difference_USD": 0.0,
+    "Status": "MATCH"
+  },
+  {
+    "Configuration": "Research",
+    "Original_USD": 7560.25,
+    "Recalculated_USD": 7560.25,
+    "Difference_USD": 0.0,
+    "Status": "MATCH"
+  }
+]

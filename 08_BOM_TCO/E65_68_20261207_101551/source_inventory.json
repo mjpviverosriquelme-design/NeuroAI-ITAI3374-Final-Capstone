@@ -1,0 +1,32 @@
+[
+  {
+    "Original": "C:\\Users\\mjviv\\Downloads\\NeuroAI_Demo\\rag_evidence\\concurrency_20261207_072318\\concurrency_summary.csv",
+    "Copy": "1_concurrency_summary.csv",
+    "SHA256": "d8d490df0beefb29359ffbb93073bb3a94602ec9b3391ecb06733ecc85d44fb4",
+    "Verified": true
+  },
+  {
+    "Original": "C:\\Users\\mjviv\\Downloads\\NeuroAI_Demo\\rag_evidence\\Evidence_57_58_Hardware_Benchmark_20261207_092021_432867\\Evidence_58_Cold_Warm_Benchmark\\benchmark_summary.csv",
+    "Copy": "2_benchmark_summary.csv",
+    "SHA256": "6b05eb0fb74dedec755861c9c42ff7fb87b7f2bcc176317dede1dcaa0785b6b4",
+    "Verified": true
+  },
+  {
+    "Original": "C:\\Users\\mjviv\\Downloads\\NeuroAI_Demo\\rag_evidence\\Evidence_57_58_Hardware_Benchmark_20261207_092021_432867\\Evidence_57_Hardware_Sizing\\cpu_gpu_speedup.csv",
+    "Copy": "3_cpu_gpu_speedup.csv",
+    "SHA256": "8c6957b1b565246b122153fd1a11a0cbd186cdd70f232ff3f099473b4e89c9bc",
+    "Verified": true
+  },
+  {
+    "Original": "C:\\Users\\mjviv\\Downloads\\NeuroAI_Demo\\rag_evidence\\E61_64_20261207_095002_862772\\Evidence_64_Scaling_and_Expansion\\ram_scaling_scenarios.csv",
+    "Copy": "4_ram_scaling_scenarios.csv",
+    "SHA256": "20d2b6a556f6adbcf0df1a3f3f39ba8afba1e50a6292122c1bd68ae03c009220",
+    "Verified": true
+  },
+  {
+    "Original": "C:\\Users\\mjviv\\Downloads\\NeuroAI_Demo\\rag_evidence\\E61_64_20261207_095002_862772\\Evidence_63_Data_Storage_Network\\archive_inventory.csv",
+    "Copy": "5_archive_inventory.csv",
+    "SHA256": "8ec603a21ea7a975b027ebcce8372f94193961c853b016a21fdf029e5a6e178b",
+    "Verified": true
+  }
+]
