@@ -1,0 +1,86 @@
+[
+  {
+    "Workers": 1,
+    "AssumedCapacityEfficiency_pct": 70.0,
+    "Projected_req_s": 0.2978,
+    "Projected_req_min": 17.871,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 1,
+    "AssumedCapacityEfficiency_pct": 85.0,
+    "Projected_req_s": 0.3617,
+    "Projected_req_min": 21.7005,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 1,
+    "AssumedCapacityEfficiency_pct": 100.0,
+    "Projected_req_s": 0.4255,
+    "Projected_req_min": 25.53,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 2,
+    "AssumedCapacityEfficiency_pct": 70.0,
+    "Projected_req_s": 0.5957,
+    "Projected_req_min": 35.742,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 2,
+    "AssumedCapacityEfficiency_pct": 85.0,
+    "Projected_req_s": 0.7233,
+    "Projected_req_min": 43.401,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 2,
+    "AssumedCapacityEfficiency_pct": 100.0,
+    "Projected_req_s": 0.851,
+    "Projected_req_min": 51.06,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 3,
+    "AssumedCapacityEfficiency_pct": 70.0,
+    "Projected_req_s": 0.8935,
+    "Projected_req_min": 53.613,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 3,
+    "AssumedCapacityEfficiency_pct": 85.0,
+    "Projected_req_s": 1.085,
+    "Projected_req_min": 65.1015,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 3,
+    "AssumedCapacityEfficiency_pct": 100.0,
+    "Projected_req_s": 1.2765,
+    "Projected_req_min": 76.59,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 4,
+    "AssumedCapacityEfficiency_pct": 70.0,
+    "Projected_req_s": 1.1914,
+    "Projected_req_min": 71.484,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 4,
+    "AssumedCapacityEfficiency_pct": 85.0,
+    "Projected_req_s": 1.4467,
+    "Projected_req_min": 86.802,
+    "Status": "HYPOTHETICAL PROJECTION"
+  },
+  {
+    "Workers": 4,
+    "AssumedCapacityEfficiency_pct": 100.0,
+    "Projected_req_s": 1.702,
+    "Projected_req_min": 102.12,
+    "Status": "HYPOTHETICAL PROJECTION"
+  }
+]

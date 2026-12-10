@@ -1,0 +1,10 @@
+[
+  {
+    "CurrentRecommendation": "Reuse existing hardware for supervised academic use",
+    "FirstExpansionOption": "Evaluate RAM expansion and workload isolation",
+    "SecondExpansionOption": "Evaluate accelerator for justified batch workloads",
+    "ThirdExpansionOption": "Evaluate independent RAG worker replicas",
+    "DistributedDeployment": "NOT IMPLEMENTED",
+    "ReleaseScope": "Conditional academic recommendation"
+  }
+]

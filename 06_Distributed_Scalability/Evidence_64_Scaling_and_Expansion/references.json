@@ -1,0 +1,27 @@
+[
+  {
+    "Source": "ITAI 3374 Final Review Class Lecture",
+    "Reference": "Slide 28",
+    "Application": "Independent workers and distributed overhead"
+  },
+  {
+    "Source": "Lab 3 Storage and Network Throughput",
+    "Reference": "Maria Jose Viveros Riquelme, course report",
+    "Application": "Historical storage and theoretical network results"
+  },
+  {
+    "Source": "Amdahl, G. M. (1967)",
+    "Reference": "https://doi.org/10.1145/1465482.1465560",
+    "Application": "Fixed-workload parallel speedup"
+  },
+  {
+    "Source": "NeuroAI Concurrency Benchmark",
+    "Reference": "Original 60-request benchmark",
+    "Application": "Observed latency, throughput and memory"
+  },
+  {
+    "Source": "NeuroAI Hardware Benchmark",
+    "Reference": "Evidence 57 and 58",
+    "Application": "Hardware sizing and model performance"
+  }
+]

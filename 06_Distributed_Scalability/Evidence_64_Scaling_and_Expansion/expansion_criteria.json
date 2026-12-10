@@ -1,0 +1,44 @@
+[
+  {
+    "Indicator": "P95 complete response latency",
+    "ObservedEvidence": "17.3091 s at 5 concurrent requests",
+    "ProposedTrigger": "Above 3 s in repeated representative tests",
+    "RequiredAction": "Measure queueing and restrict concurrency",
+    "PurchaseDecision": "Evaluate capacity only after diagnosis"
+  },
+  {
+    "Indicator": "Host RAM utilization",
+    "ObservedEvidence": "93.5 percent peak",
+    "ProposedTrigger": "Above 85 percent in repeated tests",
+    "RequiredAction": "Measure process memory and paging",
+    "PurchaseDecision": "Evaluate compatible RAM upgrade"
+  },
+  {
+    "Indicator": "Required request capacity",
+    "ObservedEvidence": "0.4255 req/s at single concurrency",
+    "ProposedTrigger": "Sustained demand exceeds approved capacity",
+    "RequiredAction": "Measure actual arrival rate and service rate",
+    "PurchaseDecision": "Evaluate independent worker replicas"
+  },
+  {
+    "Indicator": "EEG batch workload",
+    "ObservedEvidence": "Fine-tuned GPU speedup 65.8899x",
+    "ProposedTrigger": "CPU processing misses agreed batch deadline",
+    "RequiredAction": "Measure complete preprocessing and inference path",
+    "PurchaseDecision": "Compare GPU cost and time savings"
+  },
+  {
+    "Indicator": "Storage and network",
+    "ObservedEvidence": "Lab 3: historical local storage measurements",
+    "ProposedTrigger": "Data transfer exceeds agreed workload budget",
+    "RequiredAction": "Measure real network and disk throughput",
+    "PurchaseDecision": "Upgrade only the confirmed limiting component"
+  },
+  {
+    "Indicator": "Authorization",
+    "ObservedEvidence": "No integrated per-user authorization",
+    "ProposedTrigger": "Any planned private or multiuser service",
+    "RequiredAction": "Implement and verify permission checks",
+    "PurchaseDecision": "No broader release before security verification"
+  }
+]

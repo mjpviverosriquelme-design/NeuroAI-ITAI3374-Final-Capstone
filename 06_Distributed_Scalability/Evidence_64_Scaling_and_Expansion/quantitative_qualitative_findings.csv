@@ -1,0 +1,8 @@
+﻿Topic,NumericalEvidence,Interpretation,Limitation
+Concurrency,P95: 2.4830 to 23.5896 seconds,Increasing active clients increased latency,Does not prove server parallelism
+Throughput,0.4255 to 0.4380 requests/s,Little observed capacity gain,Single trial per condition
+Memory,93.5 percent peak host RAM,Limited observed memory margin,Not process-specific memory
+Amdahl,80 percent parallel fraction; 4 units: 2.5x,Serial work limits theoretical speedup,Parallel fraction is hypothetical
+Communication,1 Gbps at 80 percent: 100 MB/s,Network can limit data movement,No network transfer was measured
+Storage,Historical read: 557.84 MB/s,Local prepared data can reduce transfers,64 MiB test may be affected by caching
+Horizontal scaling,3 ideal workers: 1.2765 requests/s,Independent replicas could increase capacity,No multi-node deployment or benchmark

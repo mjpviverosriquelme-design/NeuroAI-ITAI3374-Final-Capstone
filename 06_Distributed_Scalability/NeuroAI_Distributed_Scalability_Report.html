@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NeuroAI Distributed Computing and Scalability</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6f9;
+    color: #24364b;
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 20px;
+}
+header {
+    background: #17365d;
+    color: white;
+    padding: 28px;
+    border-radius: 9px;
+}
+section {
+    background: white;
+    border-radius: 8px;
+    padding: 22px;
+    margin: 25px 0;
+    overflow-x: auto;
+}
+h2 { color: #17365d; }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+th {
+    background: #17365d;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+td {
+    padding: 10px;
+    border-bottom: 1px solid #dce3ea;
+    overflow-wrap: anywhere;
+}
+tr:nth-child(even) {
+    background: #edf2f7;
+}
+p { line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>NeuroAI - Distributed Computing and Scalability</h1>
+<p>ITAI 3374 | Final Capstone</p>
+<p>Maria Jose Viveros Riquelme</p>
+<p>Evidence 61-64 | 20261207_095002_862772</p>
+</header>
+
+<section>
+<h2>Executive interpretation</h2>
+<p>
+Existing evidence supports a supervised single-host
+academic prototype. A distributed architecture is
+proposed but has not been implemented or benchmarked.
+</p>
+<p>
+Historical measurements, theoretical calculations
+and hypothetical capacity projections are identified
+separately throughout this report.
+</p>
+</section>
+
+<section><h2>Historical Single-Host Concurrency Results</h2><table><thead><tr><th>Concurrent</th><th>Requests</th><th>P50 s</th><th>P95 s</th><th>Throughput req s</th><th>PeakRAM pct</th></tr></thead><tbody><tr><td>1</td><td>20</td><td>2.3365</td><td>2.483</td><td>0.4255</td><td>88.0</td></tr><tr><td>5</td><td>20</td><td>12.3458</td><td>17.3091</td><td>0.3694</td><td>93.5</td></tr><tr><td>10</td><td>20</td><td>21.7717</td><td>23.5896</td><td>0.438</td><td>89.6</td></tr></tbody></table></section><section><h2>Proposed Distributed RAG Components</h2><table><thead><tr><th>Component</th><th>NeuroAIFunction</th><th>Status</th></tr></thead><tbody><tr><td>Request gateway</td><td>Receive academic research questions</td><td>PROPOSED</td></tr><tr><td>Authentication</td><td>Verify individual user identity</td><td>NOT IMPLEMENTED</td></tr><tr><td>Authorization</td><td>Check permitted documents before retrieval</td><td>NOT INTEGRATED</td></tr><tr><td>Load balancer</td><td>Route requests to available healthy workers</td><td>PROPOSED</td></tr><tr><td>RAG workers</td><td>Independent TF-IDF and Qwen instances</td><td>PROPOSED MULTI-NODE</td></tr><tr><td>Versioned corpus</td><td>Distribute approved EEG documents and indexes</td><td>PROPOSED SYNCHRONIZATION</td></tr><tr><td>Health checks</td><td>Exclude unavailable workers from routing</td><td>PROPOSED DISTRIBUTED</td></tr><tr><td>Observability</td><td>Collect latency, errors and worker resource data</td><td>PROPOSED DISTRIBUTED</td></tr><tr><td>Human review</td><td>Reject unsupported scientific answers</td><td>PROTOCOL DESIGNED</td></tr></tbody></table></section><section><h2>Idealized Request Allocation Across Workers</h2><table><thead><tr><th>Workers</th><th>TotalRequests</th><th>RequestsPerWorker</th><th>MeanRequests</th><th>MaximumRequests</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>20</td><td>20</td><td>20.0</td><td>20</td><td>IDEALIZED ALLOCATION</td></tr><tr><td>2</td><td>20</td><td>10, 10</td><td>10.0</td><td>10</td><td>IDEALIZED ALLOCATION</td></tr><tr><td>3</td><td>20</td><td>7, 7, 6</td><td>6.6667</td><td>7</td><td>IDEALIZED ALLOCATION</td></tr><tr><td>4</td><td>20</td><td>5, 5, 5, 5</td><td>5.0</td><td>5</td><td>IDEALIZED ALLOCATION</td></tr></tbody></table></section><section><h2>Load Balancing Strategies</h2><table><thead><tr><th>Strategy</th><th>Definition</th><th>NeuroAIApplication</th><th>Status</th></tr></thead><tbody><tr><td>Round Robin</td><td>Distribute requests in rotation</td><td>Initial policy for equivalent workers</td><td>PROPOSED</td></tr><tr><td>Least Connections</td><td>Prefer worker with fewer active connections</td><td>Alternative for variable inference lengths</td><td>PROPOSED</td></tr><tr><td>Health-aware routing</td><td>Exclude workers that fail readiness checks</td><td>Prevent routing to unavailable Qwen instances</td><td>PROPOSED</td></tr></tbody></table></section><section><h2>Parallel and Distributed Computing Formulas</h2><table><thead><tr><th>Concept</th><th>Formula</th><th>Variables</th><th>Unit</th></tr></thead><tbody><tr><td>Speedup</td><td>S(p) = T1 / Tp</td><td>T1 = serial time; Tp = parallel time</td><td>ratio</td></tr><tr><td>Parallel efficiency</td><td>E(p) = S(p) / p * 100</td><td>p = equivalent processing units</td><td>%</td></tr><tr><td>Total parallel overhead</td><td>To = p * Tp - T1</td><td>Same workload and equivalent processing units</td><td>processor-seconds</td></tr><tr><td>Communication time</td><td>Tc = alpha + D / B</td><td>alpha = fixed latency; D = bytes; B = bytes/s</td><td>seconds</td></tr><tr><td>Synchronization waiting</td><td>Wi = Tmax - Ti</td><td>Ti = worker completion time at a barrier</td><td>seconds</td></tr><tr><td>Amdahl&#x27;s Law</td><td>S(p) = 1 / ((1-f) + f/p)</td><td>f = parallelizable fraction; p = processing units</td><td>ratio</td></tr><tr><td>Ideal replica capacity</td><td>Qn = n * Q1</td><td>n = independent equivalent workers</td><td>requests/s</td></tr></tbody></table></section><section><h2>Amdahl Law: Hypothetical Fixed-Workload Scaling</h2><table><thead><tr><th>ParallelFraction pct</th><th>ProcessingUnits</th><th>IdealSpeedup x</th><th>ParallelEfficiency pct</th><th>Status</th></tr></thead><tbody><tr><td>50.0</td><td>1</td><td>1.0</td><td>100.0</td><td>THEORETICAL SCENARIO</td></tr><tr><td>50.0</td><td>2</td><td>1.3333</td><td>66.6667</td><td>THEORETICAL SCENARIO</td></tr><tr><td>50.0</td><td>4</td><td>1.6</td><td>40.0</td><td>THEORETICAL SCENARIO</td></tr><tr><td>50.0</td><td>8</td><td>1.7778</td><td>22.2222</td><td>THEORETICAL SCENARIO</td></tr><tr><td>80.0</td><td>1</td><td>1.0</td><td>100.0</td><td>THEORETICAL SCENARIO</td></tr><tr><td>80.0</td><td>2</td><td>1.6667</td><td>83.3333</td><td>THEORETICAL SCENARIO</td></tr><tr><td>80.0</td><td>4</td><td>2.5</td><td>62.5</td><td>THEORETICAL SCENARIO</td></tr><tr><td>80.0</td><td>8</td><td>3.3333</td><td>41.6667</td><td>THEORETICAL SCENARIO</td></tr><tr><td>95.0</td><td>1</td><td>1.0</td><td>100.0</td><td>THEORETICAL SCENARIO</td></tr><tr><td>95.0</td><td>2</td><td>1.9048</td><td>95.2381</td><td>THEORETICAL SCENARIO</td></tr><tr><td>95.0</td><td>4</td><td>3.4783</td><td>86.9565</td><td>THEORETICAL SCENARIO</td></tr><tr><td>95.0</td><td>8</td><td>5.9259</td><td>74.0741</td><td>THEORETICAL SCENARIO</td></tr></tbody></table></section><section><h2>Illustrative Parallel EEG Processing Example</h2><table><thead><tr><th>Workload</th><th>SerialTime s</th><th>Processors</th><th>ParallelTime s</th><th>IdealParallelTime s</th><th>Speedup x</th><th>Efficiency pct</th><th>TotalParallelOverhead processor s</th><th>Status</th></tr></thead><tbody><tr><td>Hypothetical EEG preprocessing job</td><td>100</td><td>4</td><td>45</td><td>25.0</td><td>2.2222</td><td>55.5556</td><td>80</td><td>ILLUSTRATIVE NOT MEASURED</td></tr></tbody></table></section><section><h2>Hypothetical Index Update Synchronization</h2><table><thead><tr><th>Worker</th><th>Completion s</th><th>BarrierRelease s</th><th>Waiting s</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>8.0</td><td>12.0</td><td>4.0</td><td>HYPOTHETICAL</td></tr><tr><td>2</td><td>10.0</td><td>12.0</td><td>2.0</td><td>HYPOTHETICAL</td></tr><tr><td>3</td><td>12.0</td><td>12.0</td><td>0.0</td><td>HYPOTHETICAL</td></tr></tbody></table></section><section><h2>Observed Concurrency Growth Versus Throughput</h2><table><thead><tr><th>Concurrent</th><th>P95Growth x</th><th>ThroughputChange pct</th><th>ParallelEfficiency</th><th>EvidenceType</th></tr></thead><tbody><tr><td>1</td><td>1.0</td><td>0.0</td><td>NOT MEASURED</td><td>Historical derived comparison</td></tr><tr><td>5</td><td>6.971</td><td>-13.1845</td><td>NOT MEASURED</td><td>Historical derived comparison</td></tr><tr><td>10</td><td>9.5004</td><td>2.9377</td><td>NOT MEASURED</td><td>Historical derived comparison</td></tr></tbody></table></section><section><h2>Historical NeuroAI Experimental Dataset</h2><table><thead><tr><th>Partition</th><th>Participants</th><th>EEGRecordings</th><th>Spectrograms</th></tr></thead><tbody><tr><td>Training</td><td>14</td><td>28</td><td>420</td></tr><tr><td>Validation</td><td>3</td><td>6</td><td>90</td></tr><tr><td>Initial test</td><td>3</td><td>6</td><td>90</td></tr><tr><td>Independent holdout</td><td>10</td><td>20</td><td>300</td></tr><tr><td>Total</td><td>30</td><td>60</td><td>900</td></tr></tbody></table></section><section><h2>Measured Experimental Archive Size</h2><table><thead><tr><th>Archive</th><th>Files</th><th>ZIP MiB</th><th>Uncompressed MiB</th><th>SHA256</th><th>Status</th></tr></thead><tbody><tr><td>ITAI3374_EEG_Final_Capstone.zip</td><td>1005</td><td>149.424</td><td>189.1917</td><td>9ead0618012a10cd57ab0cb8996b52f1138d4312956c068177095223141f2d7b</td><td>INVENTORIED</td></tr></tbody></table></section><section><h2>Experimental Storage by File Type</h2><table><thead><tr><th>Extension</th><th>Files</th><th>Uncompressed MiB</th></tr></thead><tbody><tr><td>.csv</td><td>32</td><td>0.2404</td></tr><tr><td>.edf</td><td>60</td><td>72.99</td></tr><tr><td>.json</td><td>1</td><td>0.0005</td></tr><tr><td>.png</td><td>910</td><td>30.5291</td></tr><tr><td>.pth</td><td>2</td><td>85.4317</td></tr></tbody></table></section><section><h2>Current RAG Document and Index Storage</h2><table><thead><tr><th>Directory</th><th>Files</th><th>Bytes</th><th>KiB</th><th>Status</th></tr></thead><tbody><tr><td>rag_documents</td><td>1</td><td>988</td><td>0.9648</td><td>MEASURED STORAGE</td></tr><tr><td>rag_index</td><td>4</td><td>13904</td><td>13.5781</td><td>MEASURED STORAGE</td></tr></tbody></table></section><section><h2>Historical Local Storage Benchmark</h2><table><thead><tr><th>Operation</th><th>FileSize MiB</th><th>Rate MB s</th><th>EvidenceType</th></tr></thead><tbody><tr><td>Write</td><td>64</td><td>435.47</td><td>Historical Lab 3 measurement</td></tr><tr><td>Read</td><td>64</td><td>557.84</td><td>Historical Lab 3 measurement</td></tr></tbody></table></section><section><h2>Theoretical Network Transfer Times</h2><table><thead><tr><th>Network Gbps</th><th>AssumedEfficiency pct</th><th>Effective MB s</th><th>Transfer 1TB min</th><th>EEG ZIP Transfer s</th><th>EvidenceType</th></tr></thead><tbody><tr><td>1</td><td>80</td><td>100.0</td><td>166.6667</td><td>1.566824</td><td>THEORETICAL CALCULATION</td></tr><tr><td>10</td><td>80</td><td>1000.0</td><td>16.6667</td><td>0.156682</td><td>THEORETICAL CALCULATION</td></tr><tr><td>25</td><td>80</td><td>2500.0</td><td>6.6667</td><td>0.062673</td><td>THEORETICAL CALCULATION</td></tr><tr><td>100</td><td>80</td><td>10000.0</td><td>1.6667</td><td>0.015668</td><td>THEORETICAL CALCULATION</td></tr></tbody></table></section><section><h2>Illustrative Storage and Network Capacity Limits</h2><table><thead><tr><th>Network Gbps</th><th>NetworkEffective MB s</th><th>HistoricalStorageRead MB s</th><th>SimplifiedSerialPipelineLimit MB s</th><th>PossibleLimitingStage</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>100.0</td><td>557.84</td><td>100.0</td><td>Network</td><td>ILLUSTRATIVE UPPER BOUND</td></tr><tr><td>10</td><td>1000.0</td><td>557.84</td><td>557.84</td><td>Storage</td><td>ILLUSTRATIVE UPPER BOUND</td></tr><tr><td>25</td><td>2500.0</td><td>557.84</td><td>557.84</td><td>Storage</td><td>ILLUSTRATIVE UPPER BOUND</td></tr><tr><td>100</td><td>10000.0</td><td>557.84</td><td>557.84</td><td>Storage</td><td>ILLUSTRATIVE UPPER BOUND</td></tr></tbody></table></section><section><h2>NeuroAI Data and Storage Architecture</h2><table><thead><tr><th>DataCategory</th><th>Placement</th><th>Reason</th><th>Status</th></tr></thead><tbody><tr><td>Original EEG recordings</td><td>Versioned local or approved research storage</td><td>Preserve original scientific evidence</td><td>PROPOSED POLICY</td></tr><tr><td>Prepared spectrograms</td><td>Local SSD near compute resources</td><td>Avoid repeated preprocessing and transfers</td><td>PROPOSED DESIGN</td></tr><tr><td>ResNet-18 model weights</td><td>Local storage with SHA-256 manifest</td><td>Reproducible inference</td><td>PROPOSED POLICY</td></tr><tr><td>Qwen model</td><td>Local copy at each worker</td><td>Avoid repeated model transfers</td><td>PROPOSED MULTI-NODE</td></tr><tr><td>RAG documents and index</td><td>Versioned master with verified worker copies</td><td>Consistent documentary retrieval</td><td>PROPOSED MULTI-NODE</td></tr><tr><td>Experiment logs</td><td>Approved evidence storage</td><td>Traceability and reproducibility</td><td>PROPOSED POLICY</td></tr><tr><td>Backup</td><td>Local and approved secondary copy</td><td>Recovery after file or device failure</td><td>PROPOSED POLICY</td></tr></tbody></table></section><section><h2>Infrastructure Scaling Alternatives</h2><table><thead><tr><th>Strategy</th><th>Change</th><th>ExpectedBenefit</th><th>Tradeoff</th><th>Status</th></tr></thead><tbody><tr><td>Reuse existing system</td><td>Retain current CPU and RAM</td><td>Lowest incremental acquisition cost</td><td>Limited memory and concurrent capacity</td><td>CURRENT BASELINE</td></tr><tr><td>Vertical scaling - RAM</td><td>Evaluate 16 GiB or 32 GiB capacity</td><td>More memory headroom</td><td>Compatibility and actual demand must be checked</td><td>PROPOSED</td></tr><tr><td>Vertical scaling - accelerator</td><td>Evaluate compatible GPU infrastructure</td><td>Potential acceleration of suitable workloads</td><td>Cost, VRAM and software compatibility</td><td>PROPOSED</td></tr><tr><td>Horizontal scaling</td><td>Add independent RAG workers</td><td>Potential increase in total request capacity</td><td>Routing, coordination and replicated model costs</td><td>PROPOSED</td></tr><tr><td>Distributed single-job execution</td><td>Split one EEG workload across nodes</td><td>Potential reduction in fixed-job execution time</td><td>Communication and synchronization overhead</td><td>NOT CURRENTLY JUSTIFIED</td></tr></tbody></table></section><section><h2>Independent Worker Capacity Scenarios</h2><table><thead><tr><th>Workers</th><th>AssumedCapacityEfficiency pct</th><th>Projected req s</th><th>Projected req min</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>70.0</td><td>0.2978</td><td>17.871</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>1</td><td>85.0</td><td>0.3617</td><td>21.7005</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>1</td><td>100.0</td><td>0.4255</td><td>25.53</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>2</td><td>70.0</td><td>0.5957</td><td>35.742</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>2</td><td>85.0</td><td>0.7233</td><td>43.401</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>2</td><td>100.0</td><td>0.851</td><td>51.06</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>3</td><td>70.0</td><td>0.8935</td><td>53.613</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>3</td><td>85.0</td><td>1.085</td><td>65.1015</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>3</td><td>100.0</td><td>1.2765</td><td>76.59</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>4</td><td>70.0</td><td>1.1914</td><td>71.484</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>4</td><td>85.0</td><td>1.4467</td><td>86.802</td><td>HYPOTHETICAL PROJECTION</td></tr><tr><td>4</td><td>100.0</td><td>1.702</td><td>102.12</td><td>HYPOTHETICAL PROJECTION</td></tr></tbody></table></section><section><h2>Illustrative Memory Capacity Expansion</h2><table><thead><tr><th>RAMCapacity GiB</th><th>AssumedDemand GiB</th><th>EstimatedUtilization pct</th><th>EstimatedHeadroom GiB</th><th>Status</th></tr></thead><tbody><tr><td>7.811</td><td>7.3033</td><td>93.5</td><td>0.5077</td><td>FIXED-DEMAND SCENARIO</td></tr><tr><td>16</td><td>7.3033</td><td>45.6455</td><td>8.6967</td><td>FIXED-DEMAND SCENARIO</td></tr><tr><td>32</td><td>7.3033</td><td>22.8228</td><td>24.6967</td><td>FIXED-DEMAND SCENARIO</td></tr></tbody></table></section><section><h2>Measurable Infrastructure Expansion Triggers</h2><table><thead><tr><th>Indicator</th><th>ObservedEvidence</th><th>ProposedTrigger</th><th>RequiredAction</th><th>PurchaseDecision</th></tr></thead><tbody><tr><td>P95 complete response latency</td><td>17.3091 s at 5 concurrent requests</td><td>Above 3 s in repeated representative tests</td><td>Measure queueing and restrict concurrency</td><td>Evaluate capacity only after diagnosis</td></tr><tr><td>Host RAM utilization</td><td>93.5 percent peak</td><td>Above 85 percent in repeated tests</td><td>Measure process memory and paging</td><td>Evaluate compatible RAM upgrade</td></tr><tr><td>Required request capacity</td><td>0.4255 req/s at single concurrency</td><td>Sustained demand exceeds approved capacity</td><td>Measure actual arrival rate and service rate</td><td>Evaluate independent worker replicas</td></tr><tr><td>EEG batch workload</td><td>Fine-tuned GPU speedup 65.8899x</td><td>CPU processing misses agreed batch deadline</td><td>Measure complete preprocessing and inference path</td><td>Compare GPU cost and time savings</td></tr><tr><td>Storage and network</td><td>Lab 3: historical local storage measurements</td><td>Data transfer exceeds agreed workload budget</td><td>Measure real network and disk throughput</td><td>Upgrade only the confirmed limiting component</td></tr><tr><td>Authorization</td><td>No integrated per-user authorization</td><td>Any planned private or multiuser service</td><td>Implement and verify permission checks</td><td>No broader release before security verification</td></tr></tbody></table></section><section><h2>Recommended Infrastructure Growth Path</h2><table><thead><tr><th>CurrentRecommendation</th><th>FirstExpansionOption</th><th>SecondExpansionOption</th><th>ThirdExpansionOption</th><th>DistributedDeployment</th><th>ReleaseScope</th></tr></thead><tbody><tr><td>Reuse existing hardware for supervised academic use</td><td>Evaluate RAM expansion and workload isolation</td><td>Evaluate accelerator for justified batch workloads</td><td>Evaluate independent RAG worker replicas</td><td>NOT IMPLEMENTED</td><td>Conditional academic recommendation</td></tr></tbody></table></section><section><h2>Scaling Findings and Limitations</h2><table><thead><tr><th>Topic</th><th>NumericalEvidence</th><th>Interpretation</th><th>Limitation</th></tr></thead><tbody><tr><td>Concurrency</td><td>P95: 2.4830 to 23.5896 seconds</td><td>Increasing active clients increased latency</td><td>Does not prove server parallelism</td></tr><tr><td>Throughput</td><td>0.4255 to 0.4380 requests/s</td><td>Little observed capacity gain</td><td>Single trial per condition</td></tr><tr><td>Memory</td><td>93.5 percent peak host RAM</td><td>Limited observed memory margin</td><td>Not process-specific memory</td></tr><tr><td>Amdahl</td><td>80 percent parallel fraction; 4 units: 2.5x</td><td>Serial work limits theoretical speedup</td><td>Parallel fraction is hypothetical</td></tr><tr><td>Communication</td><td>1 Gbps at 80 percent: 100 MB/s</td><td>Network can limit data movement</td><td>No network transfer was measured</td></tr><tr><td>Storage</td><td>Historical read: 557.84 MB/s</td><td>Local prepared data can reduce transfers</td><td>64 MiB test may be affected by caching</td></tr><tr><td>Horizontal scaling</td><td>3 ideal workers: 1.2765 requests/s</td><td>Independent replicas could increase capacity</td><td>No multi-node deployment or benchmark</td></tr></tbody></table></section><section><h2>Technical and Experimental References</h2><table><thead><tr><th>Source</th><th>Reference</th><th>Application</th></tr></thead><tbody><tr><td>ITAI 3374 Final Review Class Lecture</td><td>Slide 28</td><td>Independent workers and distributed overhead</td></tr><tr><td>Lab 3 Storage and Network Throughput</td><td>Maria Jose Viveros Riquelme, course report</td><td>Historical storage and theoretical network results</td></tr><tr><td>Amdahl, G. M. (1967)</td><td>https://doi.org/10.1145/1465482.1465560</td><td>Fixed-workload parallel speedup</td></tr><tr><td>NeuroAI Concurrency Benchmark</td><td>Original 60-request benchmark</td><td>Observed latency, throughput and memory</td></tr><tr><td>NeuroAI Hardware Benchmark</td><td>Evidence 57 and 58</td><td>Hardware sizing and model performance</td></tr></tbody></table></section><section><h2>Evidence gaps</h2><p>No records available.</p></section>
+
+<section>
+<h2>Methodological limitations</h2>
+<p>
+Client concurrency is not equivalent to the number
+of parallel processors. Amdahl's Law is applied to
+hypothetical fixed-workload scenarios.
+</p>
+<p>
+Independent replica capacity projections are not
+Amdahl speedups and are not measured service capacity.
+</p>
+<p>
+Network efficiency is assumed to be 80 percent.
+Storage measurements are historical and based on
+a 64 MiB test.
+</p>
+<p>
+The proposed memory upgrade calculations hold
+observed equivalent host memory demand constant.
+Actual performance must be measured after any upgrade.
+</p>
+<p>
+The historical benchmark included six CSV fields
+that were not automatically mapped during the
+previous cross-check. Their direct reconciliation
+remains pending.
+</p>
+<p>No new inference or distributed test was performed.</p>
+<p>Source: Author's own elaboration.</p>
+</section>
+
+</body>
+</html>

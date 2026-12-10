@@ -1,0 +1,44 @@
+[
+  {
+    "Topic": "Concurrency",
+    "NumericalEvidence": "P95: 2.4830 to 23.5896 seconds",
+    "Interpretation": "Increasing active clients increased latency",
+    "Limitation": "Does not prove server parallelism"
+  },
+  {
+    "Topic": "Throughput",
+    "NumericalEvidence": "0.4255 to 0.4380 requests/s",
+    "Interpretation": "Little observed capacity gain",
+    "Limitation": "Single trial per condition"
+  },
+  {
+    "Topic": "Memory",
+    "NumericalEvidence": "93.5 percent peak host RAM",
+    "Interpretation": "Limited observed memory margin",
+    "Limitation": "Not process-specific memory"
+  },
+  {
+    "Topic": "Amdahl",
+    "NumericalEvidence": "80 percent parallel fraction; 4 units: 2.5x",
+    "Interpretation": "Serial work limits theoretical speedup",
+    "Limitation": "Parallel fraction is hypothetical"
+  },
+  {
+    "Topic": "Communication",
+    "NumericalEvidence": "1 Gbps at 80 percent: 100 MB/s",
+    "Interpretation": "Network can limit data movement",
+    "Limitation": "No network transfer was measured"
+  },
+  {
+    "Topic": "Storage",
+    "NumericalEvidence": "Historical read: 557.84 MB/s",
+    "Interpretation": "Local prepared data can reduce transfers",
+    "Limitation": "64 MiB test may be affected by caching"
+  },
+  {
+    "Topic": "Horizontal scaling",
+    "NumericalEvidence": "3 ideal workers: 1.2765 requests/s",
+    "Interpretation": "Independent replicas could increase capacity",
+    "Limitation": "No multi-node deployment or benchmark"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "RAMCapacity_GiB": 7.811,
+    "AssumedDemand_GiB": 7.3033,
+    "EstimatedUtilization_pct": 93.5,
+    "EstimatedHeadroom_GiB": 0.5077,
+    "Status": "FIXED-DEMAND SCENARIO"
+  },
+  {
+    "RAMCapacity_GiB": 16,
+    "AssumedDemand_GiB": 7.3033,
+    "EstimatedUtilization_pct": 45.6455,
+    "EstimatedHeadroom_GiB": 8.6967,
+    "Status": "FIXED-DEMAND SCENARIO"
+  },
+  {
+    "RAMCapacity_GiB": 32,
+    "AssumedDemand_GiB": 7.3033,
+    "EstimatedUtilization_pct": 22.8228,
+    "EstimatedHeadroom_GiB": 24.6967,
+    "Status": "FIXED-DEMAND SCENARIO"
+  }
+]

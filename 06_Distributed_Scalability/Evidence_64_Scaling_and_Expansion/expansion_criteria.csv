@@ -1,0 +1,7 @@
+﻿Indicator,ObservedEvidence,ProposedTrigger,RequiredAction,PurchaseDecision
+P95 complete response latency,17.3091 s at 5 concurrent requests,Above 3 s in repeated representative tests,Measure queueing and restrict concurrency,Evaluate capacity only after diagnosis
+Host RAM utilization,93.5 percent peak,Above 85 percent in repeated tests,Measure process memory and paging,Evaluate compatible RAM upgrade
+Required request capacity,0.4255 req/s at single concurrency,Sustained demand exceeds approved capacity,Measure actual arrival rate and service rate,Evaluate independent worker replicas
+EEG batch workload,Fine-tuned GPU speedup 65.8899x,CPU processing misses agreed batch deadline,Measure complete preprocessing and inference path,Compare GPU cost and time savings
+Storage and network,Lab 3: historical local storage measurements,Data transfer exceeds agreed workload budget,Measure real network and disk throughput,Upgrade only the confirmed limiting component
+Authorization,No integrated per-user authorization,Any planned private or multiuser service,Implement and verify permission checks,No broader release before security verification

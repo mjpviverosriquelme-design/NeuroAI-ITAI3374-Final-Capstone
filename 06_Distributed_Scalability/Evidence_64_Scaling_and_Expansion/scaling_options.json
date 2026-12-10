@@ -1,0 +1,37 @@
+[
+  {
+    "Strategy": "Reuse existing system",
+    "Change": "Retain current CPU and RAM",
+    "ExpectedBenefit": "Lowest incremental acquisition cost",
+    "Tradeoff": "Limited memory and concurrent capacity",
+    "Status": "CURRENT BASELINE"
+  },
+  {
+    "Strategy": "Vertical scaling - RAM",
+    "Change": "Evaluate 16 GiB or 32 GiB capacity",
+    "ExpectedBenefit": "More memory headroom",
+    "Tradeoff": "Compatibility and actual demand must be checked",
+    "Status": "PROPOSED"
+  },
+  {
+    "Strategy": "Vertical scaling - accelerator",
+    "Change": "Evaluate compatible GPU infrastructure",
+    "ExpectedBenefit": "Potential acceleration of suitable workloads",
+    "Tradeoff": "Cost, VRAM and software compatibility",
+    "Status": "PROPOSED"
+  },
+  {
+    "Strategy": "Horizontal scaling",
+    "Change": "Add independent RAG workers",
+    "ExpectedBenefit": "Potential increase in total request capacity",
+    "Tradeoff": "Routing, coordination and replicated model costs",
+    "Status": "PROPOSED"
+  },
+  {
+    "Strategy": "Distributed single-job execution",
+    "Change": "Split one EEG workload across nodes",
+    "ExpectedBenefit": "Potential reduction in fixed-job execution time",
+    "Tradeoff": "Communication and synchronization overhead",
+    "Status": "NOT CURRENTLY JUSTIFIED"
+  }
+]

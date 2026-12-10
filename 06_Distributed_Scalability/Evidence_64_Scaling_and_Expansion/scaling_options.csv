@@ -1,0 +1,6 @@
+﻿Strategy,Change,ExpectedBenefit,Tradeoff,Status
+Reuse existing system,Retain current CPU and RAM,Lowest incremental acquisition cost,Limited memory and concurrent capacity,CURRENT BASELINE
+Vertical scaling - RAM,Evaluate 16 GiB or 32 GiB capacity,More memory headroom,Compatibility and actual demand must be checked,PROPOSED
+Vertical scaling - accelerator,Evaluate compatible GPU infrastructure,Potential acceleration of suitable workloads,"Cost, VRAM and software compatibility",PROPOSED
+Horizontal scaling,Add independent RAG workers,Potential increase in total request capacity,"Routing, coordination and replicated model costs",PROPOSED
+Distributed single-job execution,Split one EEG workload across nodes,Potential reduction in fixed-job execution time,Communication and synchronization overhead,NOT CURRENTLY JUSTIFIED
