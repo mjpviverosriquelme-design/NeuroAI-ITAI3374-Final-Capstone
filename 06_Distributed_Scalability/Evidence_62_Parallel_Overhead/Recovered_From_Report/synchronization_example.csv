@@ -1,0 +1,4 @@
+Worker,Completion s,BarrierRelease s,Waiting s,Status
+1,8.0,12.0,4.0,HYPOTHETICAL
+2,10.0,12.0,2.0,HYPOTHETICAL
+3,12.0,12.0,0.0,HYPOTHETICAL

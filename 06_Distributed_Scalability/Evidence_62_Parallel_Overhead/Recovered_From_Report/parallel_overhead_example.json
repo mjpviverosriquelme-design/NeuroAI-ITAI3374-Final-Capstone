@@ -1,0 +1,13 @@
+[
+  {
+    "Workload": "Hypothetical EEG preprocessing job",
+    "SerialTime s": 100,
+    "Processors": 4,
+    "ParallelTime s": 45,
+    "IdealParallelTime s": 25,
+    "Speedup x": 2.2222,
+    "Efficiency pct": 55.5556,
+    "TotalParallelOverhead processor s": 80,
+    "Status": "ILLUSTRATIVE NOT MEASURED"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "ParallelFraction pct": 50,
+    "ProcessingUnits": 1,
+    "IdealSpeedup x": 1,
+    "ParallelEfficiency pct": 100,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 50,
+    "ProcessingUnits": 2,
+    "IdealSpeedup x": 1.3333,
+    "ParallelEfficiency pct": 66.6667,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 50,
+    "ProcessingUnits": 4,
+    "IdealSpeedup x": 1.6,
+    "ParallelEfficiency pct": 40,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 50,
+    "ProcessingUnits": 8,
+    "IdealSpeedup x": 1.7778,
+    "ParallelEfficiency pct": 22.2222,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 80,
+    "ProcessingUnits": 1,
+    "IdealSpeedup x": 1,
+    "ParallelEfficiency pct": 100,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 80,
+    "ProcessingUnits": 2,
+    "IdealSpeedup x": 1.6667,
+    "ParallelEfficiency pct": 83.3333,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 80,
+    "ProcessingUnits": 4,
+    "IdealSpeedup x": 2.5,
+    "ParallelEfficiency pct": 62.5,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 80,
+    "ProcessingUnits": 8,
+    "IdealSpeedup x": 3.3333,
+    "ParallelEfficiency pct": 41.6667,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 95,
+    "ProcessingUnits": 1,
+    "IdealSpeedup x": 1,
+    "ParallelEfficiency pct": 100,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 95,
+    "ProcessingUnits": 2,
+    "IdealSpeedup x": 1.9048,
+    "ParallelEfficiency pct": 95.2381,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 95,
+    "ProcessingUnits": 4,
+    "IdealSpeedup x": 3.4783,
+    "ParallelEfficiency pct": 86.9565,
+    "Status": "THEORETICAL SCENARIO"
+  },
+  {
+    "ParallelFraction pct": 95,
+    "ProcessingUnits": 8,
+    "IdealSpeedup x": 5.9259,
+    "ParallelEfficiency pct": 74.0741,
+    "Status": "THEORETICAL SCENARIO"
+  }
+]

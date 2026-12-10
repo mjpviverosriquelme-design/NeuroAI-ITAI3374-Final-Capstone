@@ -9,12 +9,12 @@ This directory documents the historical single-host concurrency benchmark, propo
 | Evidence | Contents | Publication status (December 10, 2026) |
 |---|---|---|
 | [E61 — Distributed Architecture](Evidence_61_Distributed_Architecture/) | Four CSV/JSON pairs: architecture, load balancing, strategies, observed concurrency | 8 original evidence files published |
-| E62 — Parallel Overhead | Amdahl analysis, concurrency scaling, parallel formulas, parallel overhead example and synchronization example | 10 original CSV/JSON files located on the author's computer in E61_64_20261207_095002_862772/Evidence_62_Parallel_Overhead; upload not yet confirmed at this review |
+| [E62 — Parallel Overhead](Evidence_62_Parallel_Overhead/) | Amdahl analysis, concurrency scaling, parallel formulas, parallel overhead example and synchronization example | 10 recovered CSV/JSON exports published from the HTML report; 10 original files on the author's computer remain pending |
 | [E63 — Data, Storage and Network](../05_Data_Storage_Network/Evidence_63_Data_Storage_Network/) | Data inventory, storage and theoretical transfer calculations | Published separately in section 05 |
 | [E64 — Scaling and Expansion](Evidence_64_Scaling_and_Expansion/) | Seven CSV/JSON pairs: expansion criteria, infrastructure decision, findings, RAM scenarios, references, replica capacity and scaling options | 14 evidence files published |
 | [Distributed Scalability Report](NeuroAI_Distributed_Scalability_Report.html) | Full historical report, including E61–E64 tables and methodological limitations | Published |
 
-The E62 tables are already documented in the HTML report; the summary below references those tables, not a newly executed experiment. The original CSV/JSON files should be retained and uploaded separately.
+The E62 tables are documented in the HTML report and exported as five CSV/JSON pairs under E62/Recovered_From_Report. These exports are not the original Windows files or a newly executed experiment. The original files should be retained and uploaded separately.
 
 ## 1. Historical concurrency benchmark
 
@@ -95,7 +95,7 @@ Proposed expansion triggers include repeated representative P95 above 3 s, repea
 
 ## 6. Verification and evidence boundaries
 
-The December 10 documentation review inspected the 8 E61 and 14 E64 CSV/JSON records, and the HTML report. Their paired tables and the key concurrency, Amdahl and replica-capacity results agree at the reported precision. The original E62 files were not available in the remote repository at the time of review; their reported tables were inspected in the HTML report. The six unmapped observability cross-check fields noted in that report remain unresolved. No new hardware, network, distributed or inference tests were performed. No screenshots or raw logs have been reconstructed or fabricated.
+The December 10 documentation review inspected the 8 E61 and 14 E64 CSV/JSON records, and the HTML report. Their paired tables and the key concurrency, Amdahl and replica-capacity results agree at the reported precision. The original E62 files were not available in the remote repository at the time of review; their five reported tables were extracted from the HTML report into 10 clearly identified CSV/JSON exports. The six unmapped observability cross-check fields noted in that report remain unresolved. No new hardware, network, distributed or inference tests were performed. No screenshots or raw logs have been reconstructed or fabricated.
 
 ## References
 

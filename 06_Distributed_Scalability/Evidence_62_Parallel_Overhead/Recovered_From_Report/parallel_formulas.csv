@@ -1,0 +1,8 @@
+Concept,Formula,Variables,Unit
+Speedup,S(p) = T1 / Tp,T1 = serial time; Tp = parallel time,ratio
+Parallel efficiency,E(p) = S(p) / p * 100,p = equivalent processing units,%
+Total parallel overhead,To = p * Tp - T1,Same workload and equivalent processing units,processor-seconds
+Communication time,Tc = alpha + D / B,alpha = fixed latency; D = bytes; B = bytes/s,seconds
+Synchronization waiting,Wi = Tmax - Ti,Ti = worker completion time at a barrier,seconds
+Amdahl's Law,S(p) = 1 / ((1-f) + f/p),f = parallelizable fraction; p = processing units,ratio
+Ideal replica capacity,Qn = n * Q1,n = independent equivalent workers,requests/s

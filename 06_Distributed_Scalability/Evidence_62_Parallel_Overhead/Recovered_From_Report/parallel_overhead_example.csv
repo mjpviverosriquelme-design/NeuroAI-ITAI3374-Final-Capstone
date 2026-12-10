@@ -1,0 +1,2 @@
+Workload,SerialTime s,Processors,ParallelTime s,IdealParallelTime s,Speedup x,Efficiency pct,TotalParallelOverhead processor s,Status
+Hypothetical EEG preprocessing job,100,4,45,25.0,2.2222,55.5556,80,ILLUSTRATIVE NOT MEASURED

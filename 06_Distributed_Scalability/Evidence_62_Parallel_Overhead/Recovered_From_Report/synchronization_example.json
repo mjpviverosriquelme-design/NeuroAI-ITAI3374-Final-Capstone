@@ -1,0 +1,23 @@
+[
+  {
+    "Worker": 1,
+    "Completion s": 8,
+    "BarrierRelease s": 12,
+    "Waiting s": 4,
+    "Status": "HYPOTHETICAL"
+  },
+  {
+    "Worker": 2,
+    "Completion s": 10,
+    "BarrierRelease s": 12,
+    "Waiting s": 2,
+    "Status": "HYPOTHETICAL"
+  },
+  {
+    "Worker": 3,
+    "Completion s": 12,
+    "BarrierRelease s": 12,
+    "Waiting s": 0,
+    "Status": "HYPOTHETICAL"
+  }
+]
