@@ -93,8 +93,8 @@ with_rag = generate(prompt_with_rag)
 evidence = {
     "question": question,
     "expected_answer": {
-        "participants": 30,
-        "spectrograms": 900
+        "eeg_channels": 64,
+        "sampling_frequency_hz": 160
     },
     "retrieved_chunk": best,
     "without_rag": without_rag,

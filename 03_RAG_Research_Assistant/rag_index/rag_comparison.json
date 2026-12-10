@@ -1,8 +1,8 @@
 {
   "question": "How many EEG channels were used, and what was the sampling frequency?",
   "expected_answer": {
-    "participants": 30,
-    "spectrograms": 900
+    "eeg_channels": 64,
+    "sampling_frequency_hz": 160
   },
   "retrieved_chunk": {
     "chunk_id": "D01_C04",
