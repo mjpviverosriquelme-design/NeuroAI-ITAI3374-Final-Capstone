@@ -3,7 +3,7 @@
 ITAI 3374 | Final Capstone | Maria Jose Viveros Riquelme | December 7, 2026
 
 - [Final technical defense (PDF)](NeuroAI_Final_Technical_Defense_Updated%20%282%29.pdf): 18 pages, byte-identical to the archived final PDF.
-- Editable PowerPoint: NeuroAI_Final_Technical_Defense_Updated.pptx, 18 slides, located in the project archive and packaged for upload; not yet published at the December 10 audit.
+- [Editable PowerPoint](NeuroAI_Final_Technical_Defense_Updated.pptx), 18 slides, published and verified byte-for-byte against the archived project file.
 - [Consolidated experimental evidence](../09_Experimental_Results/NeuroAI_Consolidated_Experimental_Evidence%20%284%29.xlsx): the copy in this directory is byte-identical to the copy in section 09. Use section 09 as the canonical results location.
 
 ## Coverage

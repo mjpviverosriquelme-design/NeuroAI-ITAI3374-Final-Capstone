@@ -24,6 +24,6 @@ The reuse scenario is recommended for the current academic workload. Acquisition
 
 ## Evidence status (December 10, 2026)
 
-The workbook and modeled results are available; original local E65–E68 economics records were not located in the available project archives and remain pending verification. No new price research or power measurement was performed.
+The workbook and modeled results are available; original local E65–E68 economics records were not located in the available project archives and remain pending verification. Five CSV table exports from the verified workbooks are now published; see [economic evidence locator](EVIDENCE_LOCATOR.md). The exports are not the original Windows execution files. No new price research or power measurement was performed.
 
 See [consolidated evidence](../09_Experimental_Results/NeuroAI_Consolidated_Experimental_Evidence%20%284%29.xlsx), sheets TCO, TCO sensitivity and BOM; [final report](../01_Final_Report/NeuroAI_Final_Capstone_Report_2026.pdf), section 10; and [technical defense](../10_Presentation/NeuroAI_Final_Technical_Defense_Updated%20%282%29.pdf).

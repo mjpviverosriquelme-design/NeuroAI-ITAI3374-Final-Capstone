@@ -18,7 +18,7 @@ Accuracy improvement: 11 percentage points. Ten independent subjects contributed
 
 ## Evidence inventory and boundaries
 
-At the December 10 audit, the workbook was published; the 27 individual results files and two project figures were located and packaged for upload but were not yet on the remote branch. Their intended paths are original_eeg_csv/ (26 CSV + one JSON), participant_model_comparison.png and comparative_confusion_matrices.png. These are original project files, not reconstructed measurements.
+The workbook, 27 individual results files and two project figures are now published. All 29 recovered files match the archived files by Git blob SHA. Their paths are [original_eeg_csv/](original_eeg_csv/) (26 CSV + one JSON), [participant_model_comparison.png](participant_model_comparison.png) and [comparative_confusion_matrices.png](comparative_confusion_matrices.png). These are original project files, not reconstructed measurements.
 
 The workbook consolidates other recorded evidence and modeled scenarios. It is not a substitute for individual execution records. A preliminary addendum match count (9/15) must not be confused with independent human semantic review; the [governance worksheet](../07_Security_Governance/Evidence_49/semantic_review_worksheet.json) still records pending human verdicts. Hardware measurements are in [section 04](../04_Hardware_Benchmarking/); data/storage/network in [section 05](../05_Data_Storage_Network/); scalability in [section 06](../06_Distributed_Scalability/); governance in [section 07](../07_Security_Governance/); costs in [section 08](../08_BOM_TCO/).
 

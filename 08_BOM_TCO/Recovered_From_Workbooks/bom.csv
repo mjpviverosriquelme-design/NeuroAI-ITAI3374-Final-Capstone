@@ -1,0 +1,15 @@
+Component,A — Reuse,B — Dedicated,C — Research,Evidence / basis
+CPU,Intel Core i5-8365U,Ryzen 7 7700X,Ryzen 9 9950X,A: Lab 4; B/C: proposed configurations
+GPU,Colab Tesla T4 / local CPU,RTX 5060 Ti 16 GB,RTX 5090 32 GB,T4 measured; proposed GPUs untested
+RAM,8 GB,32 GB,64 GB,Existing vs planning specifications
+Storage,Existing SSD,1 TB NVMe,2 TB NVMe,Planning specifications
+Network,Existing connection,1 Gbps target,2.5 Gbps target,"Planning targets, not measured"
+Software,Windows / Colab / PyTorch,Windows/Linux / PyTorch,Linux / PyTorch,No additional license cost assumed
+Cooling,Existing laptop,Active cooling,High-performance cooling,Included in computer budget
+Computer acquisition (USD),0,1500,6000,Budget assumptions; not verified quotes
+Backup storage (USD),80,100,200,Budget assumptions
+UPS (USD),0,150,300,Budget assumptions
+Average power (W),45,300,650,"Assumed, not measured"
+"Maintenance (3 years, USD)",150,300,750,Budget assumptions
+Cloud monthly (USD),10,0,0,A: optional planning allowance
+"Software (3 years, USD)",0,0,0,No incremental licensing assumed

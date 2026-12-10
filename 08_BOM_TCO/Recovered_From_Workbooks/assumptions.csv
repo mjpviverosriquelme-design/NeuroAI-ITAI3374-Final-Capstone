@@ -1,0 +1,8 @@
+Input,Value,Unit,Basis / source
+Ownership period,3,years,Capstone planning assumption
+Operating days,250,days/year,Planning assumption
+Daily operation,4,hours/day,Editable base case
+Electricity tariff,0.1591,USD/kWh,Planning rate carried from final report; https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+Hours over horizon,3000,hours,Calculated
+Cloud allowance,10,USD/month,"Budget assumption, not a confirmed subscription"
+Months per year,12,months,Calendar convention
