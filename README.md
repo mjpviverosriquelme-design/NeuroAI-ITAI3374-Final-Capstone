@@ -25,12 +25,12 @@ NeuroAI is a supervised academic prototype combining EEG classification with Res
 | 06_Distributed_Scalability | Proposed scaling and calculations |
 | 07_Security_Governance | Risk assessment and proposed controls |
 | 08_BOM_TCO | Economic analysis |
-| 09_Experimental_Results | Consolidated workbook |
-| 10_Presentation | Presentation slides |
+| 09_Experimental_Results | Consolidated workbook, original EEG tables and figures |
+| 10_Presentation | Final PDF and editable PowerPoint |
 | 11_Demo_Screenshots | Actual demonstration captures |
-| 12_Reproducibility | Installation and evidence inventory |
+| 12_Reproducibility | Integrated entry point, dependencies, metrics inventory and installation |
 
-The folders and artifacts will be populated as verified files are uploaded. Public Streamlit deployment is not yet verified. Local Ollama inference requires a running local Ollama server; a hosted dashboard cannot automatically access the student's localhost.
+The numbered evidence folders contain the published report, code, models, experimental results and technical defense. The integrated application setup is documented in [12_Reproducibility](12_Reproducibility/); its end-to-end execution and integrated demonstration captures in [11_Demo_Screenshots](11_Demo_Screenshots/) remain pending. Public Streamlit deployment is not yet verified. Local Ollama inference requires a running local Ollama server; a hosted dashboard cannot automatically access the student's localhost.
 
 ## Scope and limitations
 

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Final EEG model comparison",
+    "path": "09_Experimental_Results/original_eeg_csv/final_model_comparison.csv"
+  },
+  {
+    "name": "Baseline external metrics",
+    "path": "09_Experimental_Results/original_eeg_csv/baseline_external_metrics.csv"
+  },
+  {
+    "name": "Fine-tuned external metrics",
+    "path": "09_Experimental_Results/original_eeg_csv/finetuning_external_metrics.csv"
+  },
+  {
+    "name": "Participant model comparison",
+    "path": "09_Experimental_Results/original_eeg_csv/participant_model_comparison.csv"
+  },
+  {
+    "name": "Inferential statistics",
+    "path": "09_Experimental_Results/original_eeg_csv/inferential_statistics.csv"
+  },
+  {
+    "name": "Final inference benchmark",
+    "path": "04_Hardware_Benchmarking/final_inference_summary.csv"
+  },
+  {
+    "name": "Observed concurrency",
+    "path": "06_Distributed_Scalability/Evidence_61_Distributed_Architecture/observed_concurrency.csv"
+  },
+  {
+    "name": "Security control status",
+    "path": "07_Security_Governance/03_Security_Control_Implementation_Status.csv"
+  },
+  {
+    "name": "Three-year TCO",
+    "path": "08_BOM_TCO/E65_68_20261207_101551/E66/three_year_tco.csv"
+  },
+  {
+    "name": "TCO sensitivity",
+    "path": "08_BOM_TCO/E65_68_20261207_101551/E67/hours_sensitivity.csv"
+  }
+]

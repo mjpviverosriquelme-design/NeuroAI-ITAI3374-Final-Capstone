@@ -1,6 +1,7 @@
 
 import json
 import runpy
+import sys
 
 from pathlib import Path
 from datetime import datetime
@@ -8,9 +9,11 @@ from datetime import datetime
 import pandas as pd
 import streamlit as st
 
-from neuroai_rag_component import answer_question
+APP_DIR = Path(__file__).resolve().parent
+ROOT = APP_DIR.parent
+sys.path.insert(0, str(ROOT / "03_RAG_Research_Assistant"))
 
-ROOT = Path(__file__).resolve().parent
+from neuroai_rag_component import answer_question
 
 PAGE = st.sidebar.radio(
     "NeuroAI Modules",
@@ -26,7 +29,7 @@ if PAGE == "EEG Classification":
     # Reuse the original application without modifying
     # its trained weights, preprocessing or labels.
 
-    original = ROOT / "app.py"
+    original = ROOT / "02_EEG_Classification" / "app.py"
 
     if original.exists():
 
@@ -74,7 +77,7 @@ elif PAGE == "RAG Research Assistant":
                 st.session_state["rag_result"] = result
 
                 folder = (
-                    ROOT / "rag_evidence"
+                    APP_DIR / "rag_evidence"
                     / "integrated_live_runs"
                 )
 
@@ -142,7 +145,7 @@ else:
     st.title("NeuroAI")
     st.subheader("Experimental Metrics")
 
-    manifest = ROOT / "neuroai_metrics_inventory.json"
+    manifest = APP_DIR / "neuroai_metrics_inventory.json"
 
     if manifest.exists():
 
@@ -152,7 +155,7 @@ else:
 
         for item in files:
 
-            path = Path(item["path"])
+            path = ROOT / item["path"]
 
             st.subheader(item["name"])
 
