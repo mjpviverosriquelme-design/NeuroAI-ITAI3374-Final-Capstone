@@ -30,7 +30,11 @@ NeuroAI is a supervised academic prototype combining EEG classification with Res
 | 11_Demo_Screenshots | Actual demonstration captures |
 | 12_Reproducibility | Integrated entry point, dependencies, metrics inventory and installation |
 
-The numbered evidence folders contain the published report, code, models, experimental results and technical defense. The integrated application setup is documented in [12_Reproducibility](12_Reproducibility/); its end-to-end execution and integrated demonstration captures in [11_Demo_Screenshots](11_Demo_Screenshots/) remain pending. Public Streamlit deployment is not yet verified. Local Ollama inference requires a running local Ollama server; a hosted dashboard cannot automatically access the student's localhost.
+The numbered evidence folders contain the published report, code, models, experimental results and technical defense. The integrated application setup is documented in [12_Reproducibility](12_Reproducibility/); the historical local demonstration is documented in [11_Demo_Screenshots](11_Demo_Screenshots/). Execution from a clean checkout of the current revision remains pending. Public Streamlit deployment is not yet verified. Local Ollama inference requires a running local Ollama server; a hosted dashboard cannot automatically access the student's localhost.
+
+## Demonstration video
+
+[Published demonstration release](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/tag/demo-2026-12-07) | [Download MP4](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/download/demo-2026-12-07/Grabacion.2026-12-06.235000.mp4). GitHub reports the asset Grabacion.2026-12-06.235000.mp4 (173,393,814 bytes) as uploaded in the published release. Its filename and size differ from the recording used for the December 7 timestamp review; the published asset has not been visually reviewed or hash-matched to that source.
 
 ## Scope and limitations
 

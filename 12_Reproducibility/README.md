@@ -40,6 +40,8 @@ The three modules are EEG Classification, RAG Research Assistant, and Experiment
 
 Static review corrected the integrated entry point's repository-relative EEG path, RAG import path and metrics manifest path. Missing pandas and scikit-learn dependencies were added; all 10 metrics paths were verified to exist in the repository. The original EEG preprocessing, weights and RAG generation logic were not changed.
 
-The integrated interface has not been executed as part of this audit. A clean-checkout installation, actual dependency version capture, archive access and end-to-end tests remain necessary. A local service is not a verified cloud deployment. The demonstration checklist is in [section 11](../11_Demo_Screenshots/).
+The integrated interface has not been executed as part of this audit. A clean-checkout installation, actual dependency version capture, archive access and end-to-end tests remain necessary. A local service is not a verified cloud deployment. Historical demonstration observations are in [section 11](../11_Demo_Screenshots/) and [video reproducibility review](VIDEO_REPRODUCIBILITY_REVIEW.md).
+
+[Published demonstration release](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/tag/demo-2026-12-07) | [Download MP4](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/download/demo-2026-12-07/Grabacion.2026-12-06.235000.mp4). GitHub reports the asset Grabacion.2026-12-06.235000.mp4 (173,393,814 bytes) as uploaded in the published release. Its filename and size differ from the recording used for the December 7 timestamp review; the published asset has not been visually reviewed or hash-matched to that source.
 
 Academic supervised use only; not a clinical tool or unrestricted multiuser service.

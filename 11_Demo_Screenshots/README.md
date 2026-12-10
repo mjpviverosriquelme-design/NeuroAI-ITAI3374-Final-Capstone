@@ -21,7 +21,7 @@ A separate archived EEG screenshot shows an incorrect baseline prediction and a 
 
 ## Full demonstration video
 
-Planned hosting: [GitHub Releases](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases). The original December 7 recording (157 seconds) is intended for a separate release titled **NeuroAI — Final Capstone Demonstration**, with tag `demo-2026-12-07` and MP4 asset `NeuroAI_Final_Demo_2026-12-07.mp4`. Upload and public availability are pending; the Releases link is the repository's hosting location, not a verified video download yet. Before public upload, review the recording for incidental personal browser information.
+[Published demonstration release](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/tag/demo-2026-12-07) | [Download MP4](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases/download/demo-2026-12-07/Grabacion.2026-12-06.235000.mp4). GitHub reports the asset Grabacion.2026-12-06.235000.mp4 (173,393,814 bytes) as uploaded in the published release. Its filename and size differ from the recording used for the December 7 timestamp review; the published asset has not been visually reviewed or hash-matched to that source.
 
 ## Evidence package
 
