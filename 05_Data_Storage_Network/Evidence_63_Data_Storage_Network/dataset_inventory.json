@@ -1,0 +1,32 @@
+[
+  {
+    "Partition": "Training",
+    "Participants": 14,
+    "EEGRecordings": 28,
+    "Spectrograms": 420
+  },
+  {
+    "Partition": "Validation",
+    "Participants": 3,
+    "EEGRecordings": 6,
+    "Spectrograms": 90
+  },
+  {
+    "Partition": "Initial test",
+    "Participants": 3,
+    "EEGRecordings": 6,
+    "Spectrograms": 90
+  },
+  {
+    "Partition": "Independent holdout",
+    "Participants": 10,
+    "EEGRecordings": 20,
+    "Spectrograms": 300
+  },
+  {
+    "Partition": "Total",
+    "Participants": 30,
+    "EEGRecordings": 60,
+    "Spectrograms": 900
+  }
+]

@@ -1,0 +1,6 @@
+﻿Partition,Participants,EEGRecordings,Spectrograms
+Training,14,28,420
+Validation,3,6,90
+Initial test,3,6,90
+Independent holdout,10,20,300
+Total,30,60,900

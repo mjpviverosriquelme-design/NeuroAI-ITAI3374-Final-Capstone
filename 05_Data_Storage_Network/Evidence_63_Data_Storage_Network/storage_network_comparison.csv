@@ -1,0 +1,5 @@
+﻿Network_Gbps,NetworkEffective_MB_s,HistoricalStorageRead_MB_s,SimplifiedSerialPipelineLimit_MB_s,PossibleLimitingStage,Status
+1,100.0,557.84,100.0,Network,ILLUSTRATIVE UPPER BOUND
+10,1000.0,557.84,557.84,Storage,ILLUSTRATIVE UPPER BOUND
+25,2500.0,557.84,557.84,Storage,ILLUSTRATIVE UPPER BOUND
+100,10000.0,557.84,557.84,Storage,ILLUSTRATIVE UPPER BOUND

@@ -1,0 +1,14 @@
+[
+  {
+    "Operation": "Write",
+    "FileSize_MiB": 64,
+    "Rate_MB_s": 435.47,
+    "EvidenceType": "Historical Lab 3 measurement"
+  },
+  {
+    "Operation": "Read",
+    "FileSize_MiB": 64,
+    "Rate_MB_s": 557.84,
+    "EvidenceType": "Historical Lab 3 measurement"
+  }
+]

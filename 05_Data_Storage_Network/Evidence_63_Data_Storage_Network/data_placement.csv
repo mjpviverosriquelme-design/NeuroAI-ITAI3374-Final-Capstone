@@ -1,0 +1,8 @@
+﻿DataCategory,Placement,Reason,Status
+Original EEG recordings,Versioned local or approved research storage,Preserve original scientific evidence,PROPOSED POLICY
+Prepared spectrograms,Local SSD near compute resources,Avoid repeated preprocessing and transfers,PROPOSED DESIGN
+ResNet-18 model weights,Local storage with SHA-256 manifest,Reproducible inference,PROPOSED POLICY
+Qwen model,Local copy at each worker,Avoid repeated model transfers,PROPOSED MULTI-NODE
+RAG documents and index,Versioned master with verified worker copies,Consistent documentary retrieval,PROPOSED MULTI-NODE
+Experiment logs,Approved evidence storage,Traceability and reproducibility,PROPOSED POLICY
+Backup,Local and approved secondary copy,Recovery after file or device failure,PROPOSED POLICY

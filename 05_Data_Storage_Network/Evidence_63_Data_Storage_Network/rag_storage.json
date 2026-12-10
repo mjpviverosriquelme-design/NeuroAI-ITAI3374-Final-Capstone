@@ -1,0 +1,16 @@
+[
+  {
+    "Directory": "rag_documents",
+    "Files": 1,
+    "Bytes": 988,
+    "KiB": 0.9648,
+    "Status": "MEASURED STORAGE"
+  },
+  {
+    "Directory": "rag_index",
+    "Files": 4,
+    "Bytes": 13904,
+    "KiB": 13.5781,
+    "Status": "MEASURED STORAGE"
+  }
+]

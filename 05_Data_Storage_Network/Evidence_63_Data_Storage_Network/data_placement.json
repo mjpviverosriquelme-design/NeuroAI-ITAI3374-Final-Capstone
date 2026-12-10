@@ -1,0 +1,44 @@
+[
+  {
+    "DataCategory": "Original EEG recordings",
+    "Placement": "Versioned local or approved research storage",
+    "Reason": "Preserve original scientific evidence",
+    "Status": "PROPOSED POLICY"
+  },
+  {
+    "DataCategory": "Prepared spectrograms",
+    "Placement": "Local SSD near compute resources",
+    "Reason": "Avoid repeated preprocessing and transfers",
+    "Status": "PROPOSED DESIGN"
+  },
+  {
+    "DataCategory": "ResNet-18 model weights",
+    "Placement": "Local storage with SHA-256 manifest",
+    "Reason": "Reproducible inference",
+    "Status": "PROPOSED POLICY"
+  },
+  {
+    "DataCategory": "Qwen model",
+    "Placement": "Local copy at each worker",
+    "Reason": "Avoid repeated model transfers",
+    "Status": "PROPOSED MULTI-NODE"
+  },
+  {
+    "DataCategory": "RAG documents and index",
+    "Placement": "Versioned master with verified worker copies",
+    "Reason": "Consistent documentary retrieval",
+    "Status": "PROPOSED MULTI-NODE"
+  },
+  {
+    "DataCategory": "Experiment logs",
+    "Placement": "Approved evidence storage",
+    "Reason": "Traceability and reproducibility",
+    "Status": "PROPOSED POLICY"
+  },
+  {
+    "DataCategory": "Backup",
+    "Placement": "Local and approved secondary copy",
+    "Reason": "Recovery after file or device failure",
+    "Status": "PROPOSED POLICY"
+  }
+]

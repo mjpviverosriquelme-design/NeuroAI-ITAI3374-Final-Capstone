@@ -1,0 +1,34 @@
+[
+  {
+    "Network_Gbps": 1,
+    "NetworkEffective_MB_s": 100.0,
+    "HistoricalStorageRead_MB_s": 557.84,
+    "SimplifiedSerialPipelineLimit_MB_s": 100.0,
+    "PossibleLimitingStage": "Network",
+    "Status": "ILLUSTRATIVE UPPER BOUND"
+  },
+  {
+    "Network_Gbps": 10,
+    "NetworkEffective_MB_s": 1000.0,
+    "HistoricalStorageRead_MB_s": 557.84,
+    "SimplifiedSerialPipelineLimit_MB_s": 557.84,
+    "PossibleLimitingStage": "Storage",
+    "Status": "ILLUSTRATIVE UPPER BOUND"
+  },
+  {
+    "Network_Gbps": 25,
+    "NetworkEffective_MB_s": 2500.0,
+    "HistoricalStorageRead_MB_s": 557.84,
+    "SimplifiedSerialPipelineLimit_MB_s": 557.84,
+    "PossibleLimitingStage": "Storage",
+    "Status": "ILLUSTRATIVE UPPER BOUND"
+  },
+  {
+    "Network_Gbps": 100,
+    "NetworkEffective_MB_s": 10000.0,
+    "HistoricalStorageRead_MB_s": 557.84,
+    "SimplifiedSerialPipelineLimit_MB_s": 557.84,
+    "PossibleLimitingStage": "Storage",
+    "Status": "ILLUSTRATIVE UPPER BOUND"
+  }
+]

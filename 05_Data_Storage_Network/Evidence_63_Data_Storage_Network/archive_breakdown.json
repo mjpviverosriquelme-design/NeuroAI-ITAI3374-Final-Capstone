@@ -1,0 +1,27 @@
+[
+  {
+    "Extension": ".csv",
+    "Files": 32,
+    "Uncompressed_MiB": 0.2404
+  },
+  {
+    "Extension": ".edf",
+    "Files": 60,
+    "Uncompressed_MiB": 72.99
+  },
+  {
+    "Extension": ".json",
+    "Files": 1,
+    "Uncompressed_MiB": 0.0005
+  },
+  {
+    "Extension": ".png",
+    "Files": 910,
+    "Uncompressed_MiB": 30.5291
+  },
+  {
+    "Extension": ".pth",
+    "Files": 2,
+    "Uncompressed_MiB": 85.4317
+  }
+]
