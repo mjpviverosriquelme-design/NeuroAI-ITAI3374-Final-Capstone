@@ -2,17 +2,29 @@
 
 ITAI 3374 | Final Capstone | Maria Jose Viveros Riquelme
 
-## Available evidence
+## December 7, 2026 recorded local demonstration
 
-The [RAG evidence directory](../03_RAG_Research_Assistant/evidence/) contains a terminal capture, a ZIP of four terminal screenshots, and a [verification transcript](../03_RAG_Research_Assistant/evidence/terminal_verification_2026-12-10.md). The [final report](../01_Final_Report/NeuroAI_Final_Capstone_Report_2026.pdf) includes a historical local EEG demonstration image. These are prior observations, not evidence that the integrated application has been executed successfully.
+A 157-second screen recording shows the three integrated modules running locally at localhost:8512. Visual review on December 10 identified the following observations.
 
-## Integrated demonstration checklist
+| Timestamp | Evidence | Assessment |
+|---|---|---|
+| 00:08–00:10 | EEG input, CPU and baseline prediction | Baseline incorrect; 61.83% softmax, 187.55 ms |
+| 00:22 | Both models predict Eyes Closed for Eyes Open | Both incorrect; baseline 68.75%, 100.61 ms; fine-tuned 99.08%, 95.47 ms |
+| 00:48 | Invalid image rejection | Demo control observed; no model called |
+| 00:56 | Unauthorized access rejection | Simulated control, not production identity or authorization |
+| 01:44 | RAG source D01_C04, 0.5292 cosine similarity, 14.835 s, model called | Relevant retrieval observed; generated answer omits 64 channels and 160 Hz |
+| 02:08 | Acceptance criteria and concurrency | Historical dashboard: five PASS, four FAIL |
+| 02:16 | Request and resource monitoring | Previously saved results displayed |
+| 02:24 | Addendum worksheet and expected cases | Historical data displayed; human semantic review remains separate |
 
-- [ ] Launch the integrated Streamlit application from a clean checkout.
-- [ ] Show an EEG holdout sample with both model predictions and recorded latency.
-- [ ] Demonstrate an invalid input or simulated authorization failure.
-- [ ] Show documentary retrieval and local Qwen generation, including source and timing.
-- [ ] Open the experimental metrics dashboard.
-- [ ] Save actual screenshots and, if required, the demonstration recording.
+A separate archived EEG screenshot shows an incorrect baseline prediction and a correct fine-tuned prediction. This screenshot is not from the December 7 recording.
 
-Screenshots and recording of the integrated demonstration remain pending. No simulated screenshots or fabricated execution evidence are provided.
+## Evidence package
+
+The six-page report, nine video frames, prior EEG capture, timestamp/hash manifest, source provenance and transcribed acceptance criteria have been prepared for binary upload in the folder 11/12 evidence package. They are not asserted to be published until verified. Browser chrome was cropped to omit personal tab details; no application content was altered. The source recording remains separately retained (157 seconds, SHA-256 dc293f6cded1fe562978a4ec4ff40dad5fb3854fae1e50fa68db8fe2fcf881e4).
+
+Earlier terminal evidence remains in [section 03](../03_RAG_Research_Assistant/evidence/).
+
+## Limits
+
+Historical local execution is supported by the recording; execution from a clean checkout of the current Git revision is still pending. No new inference, performance benchmark, production security test or independent semantic review was performed during this documentation audit. See [reproducibility](../12_Reproducibility/).
