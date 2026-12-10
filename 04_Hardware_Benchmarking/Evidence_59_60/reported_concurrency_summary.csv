@@ -1,0 +1,4 @@
+Active_requests,Trials,P50_s,P95_s,Requests_per_s,Retrieval_median_ms,Generation_median_s,Peak_host_RAM_percent,Errors
+1,20,2.3365,2.483,0.4255,3.7138,2.2433,88,0
+5,20,12.3458,17.3091,0.3694,4.802,2.4007,93.5,0
+10,20,21.7717,23.5896,0.438,5.0682,2.1978,89.6,0

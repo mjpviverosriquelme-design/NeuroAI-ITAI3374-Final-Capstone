@@ -1,0 +1,3 @@
+Model,Parameters,FP32_MiB,FP16_MiB,INT8_MiB,4bit_MiB,Evidence
+ResNet-18,11177538,42.6389,21.3195,10.6597,5.3299,Raw theoretical weights only
+Qwen2.5:0.5b,494032768,1884.5854,942.2927,471.1464,235.5732,Raw theoretical weights only

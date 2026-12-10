@@ -1,0 +1,8 @@
+Run,Response_s,Generated_tokens,Generation_tokens_per_s,Peak_host_RAM_percent,Evidence
+First unloaded,4.8368,47,24.422,85.4,E57-58
+Warm 1,2.0572,47,23.7364,85.6,E57-58
+Warm 2,2.076,47,23.4724,85.2,E57-58
+Warm 3,2.0499,47,23.8305,85.3,E57-58
+Warm 4,2.08,47,23.4598,85.3,E57-58
+Warm 5,2.0269,47,24.1347,84.9,E57-58
+Warm median,2.0572,47,23.7364,,E57-58
