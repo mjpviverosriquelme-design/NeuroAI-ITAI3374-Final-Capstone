@@ -1,0 +1,10 @@
+﻿Component,NeuroAIFunction,Status
+Request gateway,Receive academic research questions,PROPOSED
+Authentication,Verify individual user identity,NOT IMPLEMENTED
+Authorization,Check permitted documents before retrieval,NOT INTEGRATED
+Load balancer,Route requests to available healthy workers,PROPOSED
+RAG workers,Independent TF-IDF and Qwen instances,PROPOSED MULTI-NODE
+Versioned corpus,Distribute approved EEG documents and indexes,PROPOSED SYNCHRONIZATION
+Health checks,Exclude unavailable workers from routing,PROPOSED DISTRIBUTED
+Observability,"Collect latency, errors and worker resource data",PROPOSED DISTRIBUTED
+Human review,Reject unsupported scientific answers,PROTOCOL DESIGNED

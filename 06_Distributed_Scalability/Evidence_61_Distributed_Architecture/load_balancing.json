@@ -1,0 +1,34 @@
+[
+  {
+    "Workers": 1,
+    "TotalRequests": 20,
+    "RequestsPerWorker": "20",
+    "MeanRequests": 20.0,
+    "MaximumRequests": 20,
+    "Status": "IDEALIZED ALLOCATION"
+  },
+  {
+    "Workers": 2,
+    "TotalRequests": 20,
+    "RequestsPerWorker": "10, 10",
+    "MeanRequests": 10.0,
+    "MaximumRequests": 10,
+    "Status": "IDEALIZED ALLOCATION"
+  },
+  {
+    "Workers": 3,
+    "TotalRequests": 20,
+    "RequestsPerWorker": "7, 7, 6",
+    "MeanRequests": 6.6667,
+    "MaximumRequests": 7,
+    "Status": "IDEALIZED ALLOCATION"
+  },
+  {
+    "Workers": 4,
+    "TotalRequests": 20,
+    "RequestsPerWorker": "5, 5, 5, 5",
+    "MeanRequests": 5.0,
+    "MaximumRequests": 5,
+    "Status": "IDEALIZED ALLOCATION"
+  }
+]

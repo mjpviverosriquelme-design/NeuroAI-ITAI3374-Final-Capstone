@@ -1,0 +1,47 @@
+[
+  {
+    "Component": "Request gateway",
+    "NeuroAIFunction": "Receive academic research questions",
+    "Status": "PROPOSED"
+  },
+  {
+    "Component": "Authentication",
+    "NeuroAIFunction": "Verify individual user identity",
+    "Status": "NOT IMPLEMENTED"
+  },
+  {
+    "Component": "Authorization",
+    "NeuroAIFunction": "Check permitted documents before retrieval",
+    "Status": "NOT INTEGRATED"
+  },
+  {
+    "Component": "Load balancer",
+    "NeuroAIFunction": "Route requests to available healthy workers",
+    "Status": "PROPOSED"
+  },
+  {
+    "Component": "RAG workers",
+    "NeuroAIFunction": "Independent TF-IDF and Qwen instances",
+    "Status": "PROPOSED MULTI-NODE"
+  },
+  {
+    "Component": "Versioned corpus",
+    "NeuroAIFunction": "Distribute approved EEG documents and indexes",
+    "Status": "PROPOSED SYNCHRONIZATION"
+  },
+  {
+    "Component": "Health checks",
+    "NeuroAIFunction": "Exclude unavailable workers from routing",
+    "Status": "PROPOSED DISTRIBUTED"
+  },
+  {
+    "Component": "Observability",
+    "NeuroAIFunction": "Collect latency, errors and worker resource data",
+    "Status": "PROPOSED DISTRIBUTED"
+  },
+  {
+    "Component": "Human review",
+    "NeuroAIFunction": "Reject unsupported scientific answers",
+    "Status": "PROTOCOL DESIGNED"
+  }
+]

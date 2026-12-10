@@ -1,0 +1,26 @@
+[
+  {
+    "Concurrent": 1,
+    "Requests": 20,
+    "P50_s": 2.3365,
+    "P95_s": 2.483,
+    "Throughput_req_s": 0.4255,
+    "PeakRAM_pct": 88.0
+  },
+  {
+    "Concurrent": 5,
+    "Requests": 20,
+    "P50_s": 12.3458,
+    "P95_s": 17.3091,
+    "Throughput_req_s": 0.3694,
+    "PeakRAM_pct": 93.5
+  },
+  {
+    "Concurrent": 10,
+    "Requests": 20,
+    "P50_s": 21.7717,
+    "P95_s": 23.5896,
+    "Throughput_req_s": 0.438,
+    "PeakRAM_pct": 89.6
+  }
+]

@@ -1,0 +1,4 @@
+﻿Strategy,Definition,NeuroAIApplication,Status
+Round Robin,Distribute requests in rotation,Initial policy for equivalent workers,PROPOSED
+Least Connections,Prefer worker with fewer active connections,Alternative for variable inference lengths,PROPOSED
+Health-aware routing,Exclude workers that fail readiness checks,Prevent routing to unavailable Qwen instances,PROPOSED

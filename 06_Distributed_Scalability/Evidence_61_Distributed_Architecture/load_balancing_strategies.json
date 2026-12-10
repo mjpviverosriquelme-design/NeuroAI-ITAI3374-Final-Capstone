@@ -1,0 +1,20 @@
+[
+  {
+    "Strategy": "Round Robin",
+    "Definition": "Distribute requests in rotation",
+    "NeuroAIApplication": "Initial policy for equivalent workers",
+    "Status": "PROPOSED"
+  },
+  {
+    "Strategy": "Least Connections",
+    "Definition": "Prefer worker with fewer active connections",
+    "NeuroAIApplication": "Alternative for variable inference lengths",
+    "Status": "PROPOSED"
+  },
+  {
+    "Strategy": "Health-aware routing",
+    "Definition": "Exclude workers that fail readiness checks",
+    "NeuroAIApplication": "Prevent routing to unavailable Qwen instances",
+    "Status": "PROPOSED"
+  }
+]
