@@ -1,0 +1,5 @@
+Classification,Baseline,Fine-Tuning,Difference
+Eyes Open Correct,106,117,11
+Eyes Open Incorrect,44,33,-11
+Eyes Closed Incorrect,30,8,-22
+Eyes Closed Correct,120,142,22

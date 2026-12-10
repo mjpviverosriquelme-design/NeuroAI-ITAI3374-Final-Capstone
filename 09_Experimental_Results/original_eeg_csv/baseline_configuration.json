@@ -1,0 +1,19 @@
+{
+    "Experiment": "Baseline_01",
+    "Model": "ResNet-18",
+    "Participants": 20,
+    "EEG_Recordings": 40,
+    "Spectrograms": 600,
+    "Spectrograms_Per_Participant": 30,
+    "Eyes_Open_Per_Participant": 15,
+    "Eyes_Closed_Per_Participant": 15,
+    "Training_Participants": 14,
+    "Validation_Participants": 3,
+    "Testing_Participants": 3,
+    "Epochs": 5,
+    "Batch_Size": 32,
+    "Learning_Rate": 0.001,
+    "Random_Seed": 42,
+    "Transfer_Learning": true,
+    "Trainable_Parameters": 1026
+}
