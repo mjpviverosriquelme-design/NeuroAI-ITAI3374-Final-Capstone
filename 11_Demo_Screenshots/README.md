@@ -19,6 +19,10 @@ A 157-second screen recording shows the three integrated modules running locally
 
 A separate archived EEG screenshot shows an incorrect baseline prediction and a correct fine-tuned prediction. This screenshot is not from the December 7 recording.
 
+## Full demonstration video
+
+Planned hosting: [GitHub Releases](https://github.com/mjpviverosriquelme-design/NeuroAI-ITAI3374-Final-Capstone/releases). The original December 7 recording (157 seconds) is intended for a separate release titled **NeuroAI — Final Capstone Demonstration**, with tag `demo-2026-12-07` and MP4 asset `NeuroAI_Final_Demo_2026-12-07.mp4`. Upload and public availability are pending; the Releases link is the repository's hosting location, not a verified video download yet. Before public upload, review the recording for incidental personal browser information.
+
 ## Evidence package
 
 The six-page report, nine video frames, prior EEG capture, timestamp/hash manifest, source provenance and transcribed acceptance criteria have been prepared for binary upload in the folder 11/12 evidence package. They are not asserted to be published until verified. Browser chrome was cropped to omit personal tab details; no application content was altered. The source recording remains separately retained (157 seconds, SHA-256 dc293f6cded1fe562978a4ec4ff40dad5fb3854fae1e50fa68db8fe2fcf881e4).
